@@ -1,0 +1,2355 @@
+dataset,key,biome,year,before,canopy_ok,lag,ha
+gfw,110000,Amazônia,2010,other,0,0,1075
+gfw,110001,Amazônia,2010,other,0,1,264
+gfw,110002,Amazônia,2010,other,0,2,328
+gfw,110003,Amazônia,2010,other,0,3,374
+gfw,110009,Amazônia,2010,other,0,9,10605
+gfw,110010,Amazônia,2010,other,1,0,16538
+gfw,110011,Amazônia,2010,other,1,1,9991
+gfw,110012,Amazônia,2010,other,1,2,12393
+gfw,110013,Amazônia,2010,other,1,3,11729
+gfw,110019,Amazônia,2010,other,1,9,634084
+gfw,110100,Amazônia,2010,natural,0,0,22
+gfw,110101,Amazônia,2010,natural,0,1,13
+gfw,110102,Amazônia,2010,natural,0,2,18
+gfw,110103,Amazônia,2010,natural,0,3,31
+gfw,110109,Amazônia,2010,natural,0,9,788
+gfw,110110,Amazônia,2010,natural,1,0,5876
+gfw,110111,Amazônia,2010,natural,1,1,4575
+gfw,110112,Amazônia,2010,natural,1,2,6132
+gfw,110113,Amazônia,2010,natural,1,3,6205
+gfw,110119,Amazônia,2010,natural,1,9,839196
+gfw,110201,Amazônia,2010,planted forest,0,1,0
+gfw,110202,Amazônia,2010,planted forest,0,2,0
+gfw,110209,Amazônia,2010,planted forest,0,9,7
+gfw,110210,Amazônia,2010,planted forest,1,0,0
+gfw,110211,Amazônia,2010,planted forest,1,1,4
+gfw,110212,Amazônia,2010,planted forest,1,2,15
+gfw,110213,Amazônia,2010,planted forest,1,3,4
+gfw,110219,Amazônia,2010,planted forest,1,9,6416
+gfw,111000,Amazônia,2011,other,0,0,1655
+gfw,111001,Amazônia,2011,other,0,1,1027
+gfw,111002,Amazônia,2011,other,0,2,1367
+gfw,111003,Amazônia,2011,other,0,3,593
+gfw,111009,Amazônia,2011,other,0,9,10578
+gfw,111010,Amazônia,2011,other,1,0,14083
+gfw,111011,Amazônia,2011,other,1,1,11918
+gfw,111012,Amazônia,2011,other,1,2,16091
+gfw,111013,Amazônia,2011,other,1,3,6396
+gfw,111019,Amazônia,2011,other,1,9,428330
+gfw,111100,Amazônia,2011,natural,0,0,40
+gfw,111101,Amazônia,2011,natural,0,1,102
+gfw,111102,Amazônia,2011,natural,0,2,136
+gfw,111103,Amazônia,2011,natural,0,3,56
+gfw,111109,Amazônia,2011,natural,0,9,1891
+gfw,111110,Amazônia,2011,natural,1,0,2375
+gfw,111111,Amazônia,2011,natural,1,1,7481
+gfw,111112,Amazônia,2011,natural,1,2,8963
+gfw,111113,Amazônia,2011,natural,1,3,4823
+gfw,111119,Amazônia,2011,natural,1,9,571515
+gfw,111202,Amazônia,2011,planted forest,0,2,0
+gfw,111209,Amazônia,2011,planted forest,0,9,1117
+gfw,111210,Amazônia,2011,planted forest,1,0,1
+gfw,111211,Amazônia,2011,planted forest,1,1,2
+gfw,111212,Amazônia,2011,planted forest,1,2,21
+gfw,111213,Amazônia,2011,planted forest,1,3,1
+gfw,111219,Amazônia,2011,planted forest,1,9,7149
+gfw,112000,Amazônia,2012,other,0,0,2881
+gfw,112001,Amazônia,2012,other,0,1,2575
+gfw,112002,Amazônia,2012,other,0,2,1446
+gfw,112003,Amazônia,2012,other,0,3,830
+gfw,112009,Amazônia,2012,other,0,9,14864
+gfw,112010,Amazônia,2012,other,1,0,22273
+gfw,112011,Amazônia,2012,other,1,1,24604
+gfw,112012,Amazônia,2012,other,1,2,12323
+gfw,112013,Amazônia,2012,other,1,3,8877
+gfw,112019,Amazônia,2012,other,1,9,440995
+gfw,112100,Amazônia,2012,natural,0,0,306
+gfw,112101,Amazônia,2012,natural,0,1,544
+gfw,112102,Amazônia,2012,natural,0,2,317
+gfw,112103,Amazônia,2012,natural,0,3,275
+gfw,112109,Amazônia,2012,natural,0,9,4314
+gfw,112110,Amazônia,2012,natural,1,0,6112
+gfw,112111,Amazônia,2012,natural,1,1,14157
+gfw,112112,Amazônia,2012,natural,1,2,10126
+gfw,112113,Amazônia,2012,natural,1,3,6996
+gfw,112119,Amazônia,2012,natural,1,9,904571
+gfw,112201,Amazônia,2012,planted forest,0,1,1
+gfw,112202,Amazônia,2012,planted forest,0,2,0
+gfw,112203,Amazônia,2012,planted forest,0,3,0
+gfw,112209,Amazônia,2012,planted forest,0,9,598
+gfw,112210,Amazônia,2012,planted forest,1,0,25
+gfw,112211,Amazônia,2012,planted forest,1,1,42
+gfw,112212,Amazônia,2012,planted forest,1,2,27
+gfw,112213,Amazônia,2012,planted forest,1,3,21
+gfw,112219,Amazônia,2012,planted forest,1,9,6657
+gfw,113000,Amazônia,2013,other,0,0,3891
+gfw,113001,Amazônia,2013,other,0,1,2777
+gfw,113002,Amazônia,2013,other,0,2,2467
+gfw,113003,Amazônia,2013,other,0,3,784
+gfw,113009,Amazônia,2013,other,0,9,37752
+gfw,113010,Amazônia,2013,other,1,0,5751
+gfw,113011,Amazônia,2013,other,1,1,3851
+gfw,113012,Amazônia,2013,other,1,2,3968
+gfw,113013,Amazônia,2013,other,1,3,1823
+gfw,113019,Amazônia,2013,other,1,9,182289
+gfw,113100,Amazônia,2013,natural,0,0,855
+gfw,113101,Amazônia,2013,natural,0,1,761
+gfw,113102,Amazônia,2013,natural,0,2,513
+gfw,113103,Amazônia,2013,natural,0,3,300
+gfw,113109,Amazônia,2013,natural,0,9,18006
+gfw,113110,Amazônia,2013,natural,1,0,4388
+gfw,113111,Amazônia,2013,natural,1,1,6902
+gfw,113112,Amazônia,2013,natural,1,2,6722
+gfw,113113,Amazônia,2013,natural,1,3,4764
+gfw,113119,Amazônia,2013,natural,1,9,754224
+gfw,113200,Amazônia,2013,planted forest,0,0,2
+gfw,113201,Amazônia,2013,planted forest,0,1,1
+gfw,113202,Amazônia,2013,planted forest,0,2,3
+gfw,113203,Amazônia,2013,planted forest,0,3,8
+gfw,113209,Amazônia,2013,planted forest,0,9,4155
+gfw,113210,Amazônia,2013,planted forest,1,0,4
+gfw,113211,Amazônia,2013,planted forest,1,1,2
+gfw,113212,Amazônia,2013,planted forest,1,2,84
+gfw,113213,Amazônia,2013,planted forest,1,3,52
+gfw,113219,Amazônia,2013,planted forest,1,9,4046
+gfw,114000,Amazônia,2014,other,0,0,5400
+gfw,114001,Amazônia,2014,other,0,1,4596
+gfw,114002,Amazônia,2014,other,0,2,3256
+gfw,114003,Amazônia,2014,other,0,3,1285
+gfw,114009,Amazônia,2014,other,0,9,72132
+gfw,114010,Amazônia,2014,other,1,0,8076
+gfw,114011,Amazônia,2014,other,1,1,7858
+gfw,114012,Amazônia,2014,other,1,2,7040
+gfw,114013,Amazônia,2014,other,1,3,3260
+gfw,114019,Amazônia,2014,other,1,9,335221
+gfw,114100,Amazônia,2014,natural,0,0,799
+gfw,114101,Amazônia,2014,natural,0,1,806
+gfw,114102,Amazônia,2014,natural,0,2,829
+gfw,114103,Amazônia,2014,natural,0,3,608
+gfw,114109,Amazônia,2014,natural,0,9,30008
+gfw,114110,Amazônia,2014,natural,1,0,6023
+gfw,114111,Amazônia,2014,natural,1,1,10228
+gfw,114112,Amazônia,2014,natural,1,2,11418
+gfw,114113,Amazônia,2014,natural,1,3,6084
+gfw,114119,Amazônia,2014,natural,1,9,1014103
+gfw,114200,Amazônia,2014,planted forest,0,0,5
+gfw,114201,Amazônia,2014,planted forest,0,1,13
+gfw,114202,Amazônia,2014,planted forest,0,2,14
+gfw,114203,Amazônia,2014,planted forest,0,3,6
+gfw,114209,Amazônia,2014,planted forest,0,9,6822
+gfw,114210,Amazônia,2014,planted forest,1,0,4
+gfw,114211,Amazônia,2014,planted forest,1,1,117
+gfw,114212,Amazônia,2014,planted forest,1,2,263
+gfw,114213,Amazônia,2014,planted forest,1,3,120
+gfw,114219,Amazônia,2014,planted forest,1,9,8826
+gfw,115000,Amazônia,2015,other,0,0,3548
+gfw,115001,Amazônia,2015,other,0,1,3101
+gfw,115002,Amazônia,2015,other,0,2,2255
+gfw,115003,Amazônia,2015,other,0,3,830
+gfw,115009,Amazônia,2015,other,0,9,77430
+gfw,115010,Amazônia,2015,other,1,0,4156
+gfw,115011,Amazônia,2015,other,1,1,4650
+gfw,115012,Amazônia,2015,other,1,2,3282
+gfw,115013,Amazônia,2015,other,1,3,1592
+gfw,115019,Amazônia,2015,other,1,9,246099
+gfw,115100,Amazônia,2015,natural,0,0,465
+gfw,115101,Amazônia,2015,natural,0,1,787
+gfw,115102,Amazônia,2015,natural,0,2,852
+gfw,115103,Amazônia,2015,natural,0,3,315
+gfw,115109,Amazônia,2015,natural,0,9,29954
+gfw,115110,Amazônia,2015,natural,1,0,6866
+gfw,115111,Amazônia,2015,natural,1,1,12666
+gfw,115112,Amazônia,2015,natural,1,2,10522
+gfw,115113,Amazônia,2015,natural,1,3,4747
+gfw,115119,Amazônia,2015,natural,1,9,950971
+gfw,115200,Amazônia,2015,planted forest,0,0,5
+gfw,115201,Amazônia,2015,planted forest,0,1,63
+gfw,115202,Amazônia,2015,planted forest,0,2,31
+gfw,115203,Amazônia,2015,planted forest,0,3,6
+gfw,115209,Amazônia,2015,planted forest,0,9,6186
+gfw,115210,Amazônia,2015,planted forest,1,0,2
+gfw,115211,Amazônia,2015,planted forest,1,1,98
+gfw,115212,Amazônia,2015,planted forest,1,2,190
+gfw,115213,Amazônia,2015,planted forest,1,3,17
+gfw,115219,Amazônia,2015,planted forest,1,9,7281
+gfw,116000,Amazônia,2016,other,0,0,4268
+gfw,116001,Amazônia,2016,other,0,1,4342
+gfw,116002,Amazônia,2016,other,0,2,3249
+gfw,116003,Amazônia,2016,other,0,3,1510
+gfw,116009,Amazônia,2016,other,0,9,125152
+gfw,116010,Amazônia,2016,other,1,0,5462
+gfw,116011,Amazônia,2016,other,1,1,4855
+gfw,116012,Amazônia,2016,other,1,2,4373
+gfw,116013,Amazônia,2016,other,1,3,2916
+gfw,116019,Amazônia,2016,other,1,9,451599
+gfw,116100,Amazônia,2016,natural,0,0,430
+gfw,116101,Amazônia,2016,natural,0,1,714
+gfw,116102,Amazônia,2016,natural,0,2,610
+gfw,116103,Amazônia,2016,natural,0,3,315
+gfw,116109,Amazônia,2016,natural,0,9,50072
+gfw,116110,Amazônia,2016,natural,1,0,4789
+gfw,116111,Amazônia,2016,natural,1,1,10045
+gfw,116112,Amazônia,2016,natural,1,2,7906
+gfw,116113,Amazônia,2016,natural,1,3,8322
+gfw,116119,Amazônia,2016,natural,1,9,3223925
+gfw,116200,Amazônia,2016,planted forest,0,0,8
+gfw,116201,Amazônia,2016,planted forest,0,1,20
+gfw,116202,Amazônia,2016,planted forest,0,2,7
+gfw,116203,Amazônia,2016,planted forest,0,3,9
+gfw,116209,Amazônia,2016,planted forest,0,9,5986
+gfw,116210,Amazônia,2016,planted forest,1,0,9
+gfw,116211,Amazônia,2016,planted forest,1,1,38
+gfw,116212,Amazônia,2016,planted forest,1,2,17
+gfw,116213,Amazônia,2016,planted forest,1,3,12
+gfw,116219,Amazônia,2016,planted forest,1,9,6601
+gfw,117000,Amazônia,2017,other,0,0,7748
+gfw,117001,Amazônia,2017,other,0,1,4553
+gfw,117002,Amazônia,2017,other,0,2,4254
+gfw,117003,Amazônia,2017,other,0,3,870
+gfw,117009,Amazônia,2017,other,0,9,146128
+gfw,117010,Amazônia,2017,other,1,0,5128
+gfw,117011,Amazônia,2017,other,1,1,3376
+gfw,117012,Amazônia,2017,other,1,2,3693
+gfw,117013,Amazônia,2017,other,1,3,985
+gfw,117019,Amazônia,2017,other,1,9,482393
+gfw,117100,Amazônia,2017,natural,0,0,755
+gfw,117101,Amazônia,2017,natural,0,1,917
+gfw,117102,Amazônia,2017,natural,0,2,665
+gfw,117103,Amazônia,2017,natural,0,3,203
+gfw,117109,Amazônia,2017,natural,0,9,56282
+gfw,117110,Amazônia,2017,natural,1,0,5852
+gfw,117111,Amazônia,2017,natural,1,1,8624
+gfw,117112,Amazônia,2017,natural,1,2,8615
+gfw,117113,Amazônia,2017,natural,1,3,2986
+gfw,117119,Amazônia,2017,natural,1,9,2446914
+gfw,117200,Amazônia,2017,planted forest,0,0,7
+gfw,117201,Amazônia,2017,planted forest,0,1,12
+gfw,117202,Amazônia,2017,planted forest,0,2,51
+gfw,117203,Amazônia,2017,planted forest,0,3,36
+gfw,117209,Amazônia,2017,planted forest,0,9,6083
+gfw,117210,Amazônia,2017,planted forest,1,0,9
+gfw,117211,Amazônia,2017,planted forest,1,1,18
+gfw,117212,Amazônia,2017,planted forest,1,2,76
+gfw,117213,Amazônia,2017,planted forest,1,3,50
+gfw,117219,Amazônia,2017,planted forest,1,9,4682
+gfw,118000,Amazônia,2018,other,0,0,3270
+gfw,118001,Amazônia,2018,other,0,1,5943
+gfw,118002,Amazônia,2018,other,0,2,1835
+gfw,118003,Amazônia,2018,other,0,3,131
+gfw,118009,Amazônia,2018,other,0,9,100682
+gfw,118010,Amazônia,2018,other,1,0,1931
+gfw,118011,Amazônia,2018,other,1,1,2333
+gfw,118012,Amazônia,2018,other,1,2,941
+gfw,118013,Amazônia,2018,other,1,3,148
+gfw,118019,Amazônia,2018,other,1,9,258197
+gfw,118100,Amazônia,2018,natural,0,0,522
+gfw,118101,Amazônia,2018,natural,0,1,880
+gfw,118102,Amazônia,2018,natural,0,2,305
+gfw,118103,Amazônia,2018,natural,0,3,46
+gfw,118109,Amazônia,2018,natural,0,9,45033
+gfw,118110,Amazônia,2018,natural,1,0,3350
+gfw,118111,Amazônia,2018,natural,1,1,9453
+gfw,118112,Amazônia,2018,natural,1,2,5861
+gfw,118113,Amazônia,2018,natural,1,3,1087
+gfw,118119,Amazônia,2018,natural,1,9,1570835
+gfw,118200,Amazônia,2018,planted forest,0,0,4
+gfw,118201,Amazônia,2018,planted forest,0,1,23
+gfw,118202,Amazônia,2018,planted forest,0,2,142
+gfw,118203,Amazônia,2018,planted forest,0,3,3
+gfw,118209,Amazônia,2018,planted forest,0,9,3407
+gfw,118210,Amazônia,2018,planted forest,1,0,1
+gfw,118211,Amazônia,2018,planted forest,1,1,22
+gfw,118212,Amazônia,2018,planted forest,1,2,349
+gfw,118213,Amazônia,2018,planted forest,1,3,8
+gfw,118219,Amazônia,2018,planted forest,1,9,2397
+gfw,119000,Amazônia,2019,other,0,0,5270
+gfw,119001,Amazônia,2019,other,0,1,1782
+gfw,119002,Amazônia,2019,other,0,2,276
+gfw,119003,Amazônia,2019,other,0,3,132
+gfw,119009,Amazônia,2019,other,0,9,103816
+gfw,119010,Amazônia,2019,other,1,0,3309
+gfw,119011,Amazônia,2019,other,1,1,874
+gfw,119012,Amazônia,2019,other,1,2,217
+gfw,119013,Amazônia,2019,other,1,3,94
+gfw,119019,Amazônia,2019,other,1,9,225126
+gfw,119100,Amazônia,2019,natural,0,0,336
+gfw,119101,Amazônia,2019,natural,0,1,304
+gfw,119102,Amazônia,2019,natural,0,2,104
+gfw,119103,Amazônia,2019,natural,0,3,171
+gfw,119109,Amazônia,2019,natural,0,9,39688
+gfw,119110,Amazônia,2019,natural,1,0,2391
+gfw,119111,Amazônia,2019,natural,1,1,4070
+gfw,119112,Amazônia,2019,natural,1,2,1640
+gfw,119113,Amazônia,2019,natural,1,3,2436
+gfw,119119,Amazônia,2019,natural,1,9,1539938
+gfw,119200,Amazônia,2019,planted forest,0,0,2
+gfw,119201,Amazônia,2019,planted forest,0,1,244
+gfw,119202,Amazônia,2019,planted forest,0,2,15
+gfw,119203,Amazônia,2019,planted forest,0,3,3
+gfw,119209,Amazônia,2019,planted forest,0,9,4181
+gfw,119210,Amazônia,2019,planted forest,1,0,1
+gfw,119211,Amazônia,2019,planted forest,1,1,4
+gfw,119212,Amazônia,2019,planted forest,1,2,1
+gfw,119213,Amazônia,2019,planted forest,1,3,0
+gfw,119219,Amazônia,2019,planted forest,1,9,1959
+gfw,120000,Amazônia,2020,other,0,0,2449
+gfw,120001,Amazônia,2020,other,0,1,367
+gfw,120002,Amazônia,2020,other,0,2,234
+gfw,120003,Amazônia,2020,other,0,3,253
+gfw,120009,Amazônia,2020,other,0,9,136260
+gfw,120010,Amazônia,2020,other,1,0,1854
+gfw,120011,Amazônia,2020,other,1,1,247
+gfw,120012,Amazônia,2020,other,1,2,160
+gfw,120013,Amazônia,2020,other,1,3,487
+gfw,120019,Amazônia,2020,other,1,9,293475
+gfw,120100,Amazônia,2020,natural,0,0,259
+gfw,120101,Amazônia,2020,natural,0,1,145
+gfw,120102,Amazônia,2020,natural,0,2,48
+gfw,120103,Amazônia,2020,natural,0,3,110
+gfw,120109,Amazônia,2020,natural,0,9,39700
+gfw,120110,Amazônia,2020,natural,1,0,818
+gfw,120111,Amazônia,2020,natural,1,1,3191
+gfw,120112,Amazônia,2020,natural,1,2,1001
+gfw,120113,Amazônia,2020,natural,1,3,2120
+gfw,120119,Amazônia,2020,natural,1,9,1720215
+gfw,120200,Amazônia,2020,planted forest,0,0,10
+gfw,120201,Amazônia,2020,planted forest,0,1,2
+gfw,120202,Amazônia,2020,planted forest,0,2,2
+gfw,120209,Amazônia,2020,planted forest,0,9,2489
+gfw,120210,Amazônia,2020,planted forest,1,0,3
+gfw,120212,Amazônia,2020,planted forest,1,2,1
+gfw,120219,Amazônia,2020,planted forest,1,9,2179
+gfw,121000,Amazônia,2021,other,0,0,2047
+gfw,121001,Amazônia,2021,other,0,1,436
+gfw,121002,Amazônia,2021,other,0,2,357
+gfw,121009,Amazônia,2021,other,0,9,141556
+gfw,121010,Amazônia,2021,other,1,0,822
+gfw,121011,Amazônia,2021,other,1,1,92
+gfw,121012,Amazônia,2021,other,1,2,262
+gfw,121019,Amazônia,2021,other,1,9,243416
+gfw,121100,Amazônia,2021,natural,0,0,167
+gfw,121101,Amazônia,2021,natural,0,1,48
+gfw,121102,Amazônia,2021,natural,0,2,73
+gfw,121109,Amazônia,2021,natural,0,9,38142
+gfw,121110,Amazônia,2021,natural,1,0,1142
+gfw,121111,Amazônia,2021,natural,1,1,862
+gfw,121112,Amazônia,2021,natural,1,2,1463
+gfw,121119,Amazônia,2021,natural,1,9,1600727
+gfw,121200,Amazônia,2021,planted forest,0,0,0
+gfw,121201,Amazônia,2021,planted forest,0,1,0
+gfw,121209,Amazônia,2021,planted forest,0,9,3918
+gfw,121210,Amazônia,2021,planted forest,1,0,0
+gfw,121219,Amazônia,2021,planted forest,1,9,1801
+gfw,122000,Amazônia,2022,other,0,0,3700
+gfw,122001,Amazônia,2022,other,0,1,223
+gfw,122009,Amazônia,2022,other,0,9,146015
+gfw,122010,Amazônia,2022,other,1,0,2198
+gfw,122011,Amazônia,2022,other,1,1,134
+gfw,122019,Amazônia,2022,other,1,9,299757
+gfw,122100,Amazônia,2022,natural,0,0,36
+gfw,122101,Amazônia,2022,natural,0,1,153
+gfw,122109,Amazônia,2022,natural,0,9,56184
+gfw,122110,Amazônia,2022,natural,1,0,118
+gfw,122111,Amazônia,2022,natural,1,1,856
+gfw,122119,Amazônia,2022,natural,1,9,1869033
+gfw,122201,Amazônia,2022,planted forest,0,1,0
+gfw,122209,Amazônia,2022,planted forest,0,9,3113
+gfw,122211,Amazônia,2022,planted forest,1,1,0
+gfw,122219,Amazônia,2022,planted forest,1,9,1293
+gfw,123000,Amazônia,2023,other,0,0,4128
+gfw,123009,Amazônia,2023,other,0,9,163578
+gfw,123010,Amazônia,2023,other,1,0,1475
+gfw,123019,Amazônia,2023,other,1,9,311261
+gfw,123100,Amazônia,2023,natural,0,0,83
+gfw,123109,Amazônia,2023,natural,0,9,61052
+gfw,123110,Amazônia,2023,natural,1,0,345
+gfw,123119,Amazônia,2023,natural,1,9,1241163
+gfw,123200,Amazônia,2023,planted forest,0,0,0
+gfw,123209,Amazônia,2023,planted forest,0,9,3518
+gfw,123210,Amazônia,2023,planted forest,1,0,0
+gfw,123219,Amazônia,2023,planted forest,1,9,1445
+gfw,210000,Caatinga,2010,other,0,0,2976
+gfw,210001,Caatinga,2010,other,0,1,434
+gfw,210002,Caatinga,2010,other,0,2,496
+gfw,210003,Caatinga,2010,other,0,3,557
+gfw,210009,Caatinga,2010,other,0,9,47481
+gfw,210010,Caatinga,2010,other,1,0,3136
+gfw,210011,Caatinga,2010,other,1,1,450
+gfw,210012,Caatinga,2010,other,1,2,429
+gfw,210013,Caatinga,2010,other,1,3,548
+gfw,210019,Caatinga,2010,other,1,9,66737
+gfw,210100,Caatinga,2010,natural,0,0,184
+gfw,210101,Caatinga,2010,natural,0,1,221
+gfw,210102,Caatinga,2010,natural,0,2,234
+gfw,210103,Caatinga,2010,natural,0,3,562
+gfw,210109,Caatinga,2010,natural,0,9,35372
+gfw,210110,Caatinga,2010,natural,1,0,424
+gfw,210111,Caatinga,2010,natural,1,1,361
+gfw,210112,Caatinga,2010,natural,1,2,475
+gfw,210113,Caatinga,2010,natural,1,3,714
+gfw,210119,Caatinga,2010,natural,1,9,128536
+gfw,210203,Caatinga,2010,planted forest,0,3,0
+gfw,210209,Caatinga,2010,planted forest,0,9,7
+gfw,210213,Caatinga,2010,planted forest,1,3,0
+gfw,210219,Caatinga,2010,planted forest,1,9,32
+gfw,211000,Caatinga,2011,other,0,0,1188
+gfw,211001,Caatinga,2011,other,0,1,185
+gfw,211002,Caatinga,2011,other,0,2,209
+gfw,211003,Caatinga,2011,other,0,3,143
+gfw,211009,Caatinga,2011,other,0,9,15710
+gfw,211010,Caatinga,2011,other,1,0,958
+gfw,211011,Caatinga,2011,other,1,1,241
+gfw,211012,Caatinga,2011,other,1,2,264
+gfw,211013,Caatinga,2011,other,1,3,158
+gfw,211019,Caatinga,2011,other,1,9,26597
+gfw,211100,Caatinga,2011,natural,0,0,40
+gfw,211101,Caatinga,2011,natural,0,1,100
+gfw,211102,Caatinga,2011,natural,0,2,204
+gfw,211103,Caatinga,2011,natural,0,3,192
+gfw,211109,Caatinga,2011,natural,0,9,13916
+gfw,211110,Caatinga,2011,natural,1,0,65
+gfw,211111,Caatinga,2011,natural,1,1,369
+gfw,211112,Caatinga,2011,natural,1,2,549
+gfw,211113,Caatinga,2011,natural,1,3,414
+gfw,211119,Caatinga,2011,natural,1,9,60034
+gfw,211209,Caatinga,2011,planted forest,0,9,7
+gfw,211219,Caatinga,2011,planted forest,1,9,48
+gfw,212000,Caatinga,2012,other,0,0,3149
+gfw,212001,Caatinga,2012,other,0,1,618
+gfw,212002,Caatinga,2012,other,0,2,518
+gfw,212003,Caatinga,2012,other,0,3,613
+gfw,212009,Caatinga,2012,other,0,9,59542
+gfw,212010,Caatinga,2012,other,1,0,1926
+gfw,212011,Caatinga,2012,other,1,1,469
+gfw,212012,Caatinga,2012,other,1,2,672
+gfw,212013,Caatinga,2012,other,1,3,689
+gfw,212019,Caatinga,2012,other,1,9,70289
+gfw,212100,Caatinga,2012,natural,0,0,100
+gfw,212101,Caatinga,2012,natural,0,1,296
+gfw,212102,Caatinga,2012,natural,0,2,279
+gfw,212103,Caatinga,2012,natural,0,3,385
+gfw,212109,Caatinga,2012,natural,0,9,42294
+gfw,212110,Caatinga,2012,natural,1,0,619
+gfw,212111,Caatinga,2012,natural,1,1,1128
+gfw,212112,Caatinga,2012,natural,1,2,609
+gfw,212113,Caatinga,2012,natural,1,3,867
+gfw,212119,Caatinga,2012,natural,1,9,116873
+gfw,212202,Caatinga,2012,planted forest,0,2,0
+gfw,212209,Caatinga,2012,planted forest,0,9,28
+gfw,212219,Caatinga,2012,planted forest,1,9,23
+gfw,213000,Caatinga,2013,other,0,0,2092
+gfw,213001,Caatinga,2013,other,0,1,251
+gfw,213002,Caatinga,2013,other,0,2,401
+gfw,213003,Caatinga,2013,other,0,3,186
+gfw,213009,Caatinga,2013,other,0,9,23496
+gfw,213010,Caatinga,2013,other,1,0,316
+gfw,213011,Caatinga,2013,other,1,1,59
+gfw,213012,Caatinga,2013,other,1,2,148
+gfw,213013,Caatinga,2013,other,1,3,77
+gfw,213019,Caatinga,2013,other,1,9,7175
+gfw,213100,Caatinga,2013,natural,0,0,208
+gfw,213101,Caatinga,2013,natural,0,1,323
+gfw,213102,Caatinga,2013,natural,0,2,614
+gfw,213103,Caatinga,2013,natural,0,3,253
+gfw,213109,Caatinga,2013,natural,0,9,55318
+gfw,213110,Caatinga,2013,natural,1,0,235
+gfw,213111,Caatinga,2013,natural,1,1,477
+gfw,213112,Caatinga,2013,natural,1,2,1671
+gfw,213113,Caatinga,2013,natural,1,3,807
+gfw,213119,Caatinga,2013,natural,1,9,111499
+gfw,213200,Caatinga,2013,planted forest,0,0,0
+gfw,213201,Caatinga,2013,planted forest,0,1,0
+gfw,213202,Caatinga,2013,planted forest,0,2,0
+gfw,213209,Caatinga,2013,planted forest,0,9,79
+gfw,213212,Caatinga,2013,planted forest,1,2,0
+gfw,213219,Caatinga,2013,planted forest,1,9,58
+gfw,214000,Caatinga,2014,other,0,0,3787
+gfw,214001,Caatinga,2014,other,0,1,510
+gfw,214002,Caatinga,2014,other,0,2,304
+gfw,214003,Caatinga,2014,other,0,3,178
+gfw,214009,Caatinga,2014,other,0,9,20862
+gfw,214010,Caatinga,2014,other,1,0,568
+gfw,214011,Caatinga,2014,other,1,1,210
+gfw,214012,Caatinga,2014,other,1,2,120
+gfw,214013,Caatinga,2014,other,1,3,68
+gfw,214019,Caatinga,2014,other,1,9,7619
+gfw,214100,Caatinga,2014,natural,0,0,389
+gfw,214101,Caatinga,2014,natural,0,1,771
+gfw,214102,Caatinga,2014,natural,0,2,501
+gfw,214103,Caatinga,2014,natural,0,3,376
+gfw,214109,Caatinga,2014,natural,0,9,56673
+gfw,214110,Caatinga,2014,natural,1,0,249
+gfw,214111,Caatinga,2014,natural,1,1,1370
+gfw,214112,Caatinga,2014,natural,1,2,916
+gfw,214113,Caatinga,2014,natural,1,3,511
+gfw,214119,Caatinga,2014,natural,1,9,109572
+gfw,214200,Caatinga,2014,planted forest,0,0,0
+gfw,214201,Caatinga,2014,planted forest,0,1,0
+gfw,214203,Caatinga,2014,planted forest,0,3,0
+gfw,214209,Caatinga,2014,planted forest,0,9,288
+gfw,214212,Caatinga,2014,planted forest,1,2,0
+gfw,214213,Caatinga,2014,planted forest,1,3,0
+gfw,214219,Caatinga,2014,planted forest,1,9,97
+gfw,215000,Caatinga,2015,other,0,0,3147
+gfw,215001,Caatinga,2015,other,0,1,183
+gfw,215002,Caatinga,2015,other,0,2,153
+gfw,215003,Caatinga,2015,other,0,3,65
+gfw,215009,Caatinga,2015,other,0,9,11208
+gfw,215010,Caatinga,2015,other,1,0,409
+gfw,215011,Caatinga,2015,other,1,1,69
+gfw,215012,Caatinga,2015,other,1,2,60
+gfw,215013,Caatinga,2015,other,1,3,29
+gfw,215019,Caatinga,2015,other,1,9,4334
+gfw,215100,Caatinga,2015,natural,0,0,260
+gfw,215101,Caatinga,2015,natural,0,1,416
+gfw,215102,Caatinga,2015,natural,0,2,380
+gfw,215103,Caatinga,2015,natural,0,3,241
+gfw,215109,Caatinga,2015,natural,0,9,41139
+gfw,215110,Caatinga,2015,natural,1,0,251
+gfw,215111,Caatinga,2015,natural,1,1,450
+gfw,215112,Caatinga,2015,natural,1,2,551
+gfw,215113,Caatinga,2015,natural,1,3,272
+gfw,215119,Caatinga,2015,natural,1,9,89612
+gfw,215201,Caatinga,2015,planted forest,0,1,1
+gfw,215209,Caatinga,2015,planted forest,0,9,288
+gfw,215213,Caatinga,2015,planted forest,1,3,0
+gfw,215219,Caatinga,2015,planted forest,1,9,185
+gfw,216000,Caatinga,2016,other,0,0,6493
+gfw,216001,Caatinga,2016,other,0,1,267
+gfw,216002,Caatinga,2016,other,0,2,168
+gfw,216003,Caatinga,2016,other,0,3,287
+gfw,216009,Caatinga,2016,other,0,9,19857
+gfw,216010,Caatinga,2016,other,1,0,672
+gfw,216011,Caatinga,2016,other,1,1,144
+gfw,216012,Caatinga,2016,other,1,2,88
+gfw,216013,Caatinga,2016,other,1,3,64
+gfw,216019,Caatinga,2016,other,1,9,9918
+gfw,216100,Caatinga,2016,natural,0,0,271
+gfw,216101,Caatinga,2016,natural,0,1,531
+gfw,216102,Caatinga,2016,natural,0,2,336
+gfw,216103,Caatinga,2016,natural,0,3,382
+gfw,216109,Caatinga,2016,natural,0,9,75747
+gfw,216110,Caatinga,2016,natural,1,0,289
+gfw,216111,Caatinga,2016,natural,1,1,609
+gfw,216112,Caatinga,2016,natural,1,2,443
+gfw,216113,Caatinga,2016,natural,1,3,312
+gfw,216119,Caatinga,2016,natural,1,9,225096
+gfw,216203,Caatinga,2016,planted forest,0,3,1
+gfw,216209,Caatinga,2016,planted forest,0,9,424
+gfw,216219,Caatinga,2016,planted forest,1,9,154
+gfw,217000,Caatinga,2017,other,0,0,6457
+gfw,217001,Caatinga,2017,other,0,1,159
+gfw,217002,Caatinga,2017,other,0,2,228
+gfw,217003,Caatinga,2017,other,0,3,104
+gfw,217009,Caatinga,2017,other,0,9,16771
+gfw,217010,Caatinga,2017,other,1,0,644
+gfw,217011,Caatinga,2017,other,1,1,51
+gfw,217012,Caatinga,2017,other,1,2,54
+gfw,217013,Caatinga,2017,other,1,3,19
+gfw,217019,Caatinga,2017,other,1,9,5677
+gfw,217100,Caatinga,2017,natural,0,0,335
+gfw,217101,Caatinga,2017,natural,0,1,299
+gfw,217102,Caatinga,2017,natural,0,2,426
+gfw,217103,Caatinga,2017,natural,0,3,188
+gfw,217109,Caatinga,2017,natural,0,9,60104
+gfw,217110,Caatinga,2017,natural,1,0,151
+gfw,217111,Caatinga,2017,natural,1,1,239
+gfw,217112,Caatinga,2017,natural,1,2,326
+gfw,217113,Caatinga,2017,natural,1,3,165
+gfw,217119,Caatinga,2017,natural,1,9,83280
+gfw,217200,Caatinga,2017,planted forest,0,0,0
+gfw,217202,Caatinga,2017,planted forest,0,2,0
+gfw,217203,Caatinga,2017,planted forest,0,3,9
+gfw,217209,Caatinga,2017,planted forest,0,9,492
+gfw,217213,Caatinga,2017,planted forest,1,3,0
+gfw,217219,Caatinga,2017,planted forest,1,9,59
+gfw,218000,Caatinga,2018,other,0,0,4347
+gfw,218001,Caatinga,2018,other,0,1,105
+gfw,218002,Caatinga,2018,other,0,2,29
+gfw,218003,Caatinga,2018,other,0,3,13
+gfw,218009,Caatinga,2018,other,0,9,8736
+gfw,218010,Caatinga,2018,other,1,0,486
+gfw,218011,Caatinga,2018,other,1,1,18
+gfw,218012,Caatinga,2018,other,1,2,10
+gfw,218013,Caatinga,2018,other,1,3,1
+gfw,218019,Caatinga,2018,other,1,9,3002
+gfw,218100,Caatinga,2018,natural,0,0,143
+gfw,218101,Caatinga,2018,natural,0,1,278
+gfw,218102,Caatinga,2018,natural,0,2,135
+gfw,218103,Caatinga,2018,natural,0,3,21
+gfw,218109,Caatinga,2018,natural,0,9,46841
+gfw,218110,Caatinga,2018,natural,1,0,31
+gfw,218111,Caatinga,2018,natural,1,1,210
+gfw,218112,Caatinga,2018,natural,1,2,200
+gfw,218113,Caatinga,2018,natural,1,3,164
+gfw,218119,Caatinga,2018,natural,1,9,107886
+gfw,218200,Caatinga,2018,planted forest,0,0,0
+gfw,218201,Caatinga,2018,planted forest,0,1,0
+gfw,218202,Caatinga,2018,planted forest,0,2,2
+gfw,218209,Caatinga,2018,planted forest,0,9,962
+gfw,218219,Caatinga,2018,planted forest,1,9,126
+gfw,219000,Caatinga,2019,other,0,0,3213
+gfw,219001,Caatinga,2019,other,0,1,33
+gfw,219002,Caatinga,2019,other,0,2,7
+gfw,219003,Caatinga,2019,other,0,3,3
+gfw,219009,Caatinga,2019,other,0,9,6103
+gfw,219010,Caatinga,2019,other,1,0,418
+gfw,219011,Caatinga,2019,other,1,1,14
+gfw,219012,Caatinga,2019,other,1,2,15
+gfw,219013,Caatinga,2019,other,1,3,1
+gfw,219019,Caatinga,2019,other,1,9,2923
+gfw,219100,Caatinga,2019,natural,0,0,100
+gfw,219101,Caatinga,2019,natural,0,1,79
+gfw,219102,Caatinga,2019,natural,0,2,54
+gfw,219103,Caatinga,2019,natural,0,3,3
+gfw,219109,Caatinga,2019,natural,0,9,27303
+gfw,219110,Caatinga,2019,natural,1,0,273
+gfw,219111,Caatinga,2019,natural,1,1,124
+gfw,219112,Caatinga,2019,natural,1,2,109
+gfw,219113,Caatinga,2019,natural,1,3,29
+gfw,219119,Caatinga,2019,natural,1,9,60233
+gfw,219209,Caatinga,2019,planted forest,0,9,171
+gfw,219219,Caatinga,2019,planted forest,1,9,29
+gfw,220000,Caatinga,2020,other,0,0,4597
+gfw,220001,Caatinga,2020,other,0,1,16
+gfw,220002,Caatinga,2020,other,0,2,9
+gfw,220003,Caatinga,2020,other,0,3,3
+gfw,220009,Caatinga,2020,other,0,9,6625
+gfw,220010,Caatinga,2020,other,1,0,748
+gfw,220011,Caatinga,2020,other,1,1,22
+gfw,220012,Caatinga,2020,other,1,2,6
+gfw,220013,Caatinga,2020,other,1,3,10
+gfw,220019,Caatinga,2020,other,1,9,3481
+gfw,220100,Caatinga,2020,natural,0,0,272
+gfw,220101,Caatinga,2020,natural,0,1,315
+gfw,220102,Caatinga,2020,natural,0,2,76
+gfw,220103,Caatinga,2020,natural,0,3,214
+gfw,220109,Caatinga,2020,natural,0,9,34640
+gfw,220110,Caatinga,2020,natural,1,0,279
+gfw,220111,Caatinga,2020,natural,1,1,790
+gfw,220112,Caatinga,2020,natural,1,2,123
+gfw,220113,Caatinga,2020,natural,1,3,125
+gfw,220119,Caatinga,2020,natural,1,9,83898
+gfw,220200,Caatinga,2020,planted forest,0,0,0
+gfw,220203,Caatinga,2020,planted forest,0,3,0
+gfw,220209,Caatinga,2020,planted forest,0,9,342
+gfw,220219,Caatinga,2020,planted forest,1,9,60
+gfw,221000,Caatinga,2021,other,0,0,3372
+gfw,221001,Caatinga,2021,other,0,1,28
+gfw,221002,Caatinga,2021,other,0,2,93
+gfw,221009,Caatinga,2021,other,0,9,15572
+gfw,221010,Caatinga,2021,other,1,0,559
+gfw,221011,Caatinga,2021,other,1,1,30
+gfw,221012,Caatinga,2021,other,1,2,10
+gfw,221019,Caatinga,2021,other,1,9,7455
+gfw,221100,Caatinga,2021,natural,0,0,931
+gfw,221101,Caatinga,2021,natural,0,1,121
+gfw,221102,Caatinga,2021,natural,0,2,35
+gfw,221109,Caatinga,2021,natural,0,9,43945
+gfw,221110,Caatinga,2021,natural,1,0,149
+gfw,221111,Caatinga,2021,natural,1,1,228
+gfw,221112,Caatinga,2021,natural,1,2,84
+gfw,221119,Caatinga,2021,natural,1,9,110264
+gfw,221209,Caatinga,2021,planted forest,0,9,68
+gfw,221219,Caatinga,2021,planted forest,1,9,9
+gfw,222000,Caatinga,2022,other,0,0,3496
+gfw,222001,Caatinga,2022,other,0,1,170
+gfw,222009,Caatinga,2022,other,0,9,12264
+gfw,222010,Caatinga,2022,other,1,0,387
+gfw,222011,Caatinga,2022,other,1,1,195
+gfw,222019,Caatinga,2022,other,1,9,12116
+gfw,222100,Caatinga,2022,natural,0,0,172
+gfw,222101,Caatinga,2022,natural,0,1,140
+gfw,222109,Caatinga,2022,natural,0,9,42218
+gfw,222110,Caatinga,2022,natural,1,0,60
+gfw,222111,Caatinga,2022,natural,1,1,429
+gfw,222119,Caatinga,2022,natural,1,9,138262
+gfw,222209,Caatinga,2022,planted forest,0,9,53
+gfw,222219,Caatinga,2022,planted forest,1,9,29
+gfw,223000,Caatinga,2023,other,0,0,2620
+gfw,223009,Caatinga,2023,other,0,9,25630
+gfw,223010,Caatinga,2023,other,1,0,374
+gfw,223019,Caatinga,2023,other,1,9,11794
+gfw,223100,Caatinga,2023,natural,0,0,463
+gfw,223109,Caatinga,2023,natural,0,9,66270
+gfw,223110,Caatinga,2023,natural,1,0,357
+gfw,223119,Caatinga,2023,natural,1,9,136619
+gfw,223209,Caatinga,2023,planted forest,0,9,374
+gfw,223219,Caatinga,2023,planted forest,1,9,76
+gfw,310000,Cerrado,2010,other,0,0,40219
+gfw,310001,Cerrado,2010,other,0,1,2438
+gfw,310002,Cerrado,2010,other,0,2,2611
+gfw,310003,Cerrado,2010,other,0,3,1276
+gfw,310009,Cerrado,2010,other,0,9,23122
+gfw,310010,Cerrado,2010,other,1,0,40790
+gfw,310011,Cerrado,2010,other,1,1,3985
+gfw,310012,Cerrado,2010,other,1,2,4819
+gfw,310013,Cerrado,2010,other,1,3,3002
+gfw,310019,Cerrado,2010,other,1,9,139006
+gfw,310100,Cerrado,2010,natural,0,0,14967
+gfw,310101,Cerrado,2010,natural,0,1,7512
+gfw,310102,Cerrado,2010,natural,0,2,13877
+gfw,310103,Cerrado,2010,natural,0,3,2735
+gfw,310109,Cerrado,2010,natural,0,9,24587
+gfw,310110,Cerrado,2010,natural,1,0,20808
+gfw,310111,Cerrado,2010,natural,1,1,12021
+gfw,310112,Cerrado,2010,natural,1,2,25255
+gfw,310113,Cerrado,2010,natural,1,3,9460
+gfw,310119,Cerrado,2010,natural,1,9,278000
+gfw,310200,Cerrado,2010,planted forest,0,0,2
+gfw,310201,Cerrado,2010,planted forest,0,1,2
+gfw,310202,Cerrado,2010,planted forest,0,2,1
+gfw,310203,Cerrado,2010,planted forest,0,3,7
+gfw,310209,Cerrado,2010,planted forest,0,9,5410
+gfw,310210,Cerrado,2010,planted forest,1,0,44
+gfw,310211,Cerrado,2010,planted forest,1,1,149
+gfw,310212,Cerrado,2010,planted forest,1,2,495
+gfw,310213,Cerrado,2010,planted forest,1,3,650
+gfw,310219,Cerrado,2010,planted forest,1,9,74027
+gfw,311000,Cerrado,2011,other,0,0,11361
+gfw,311001,Cerrado,2011,other,0,1,2391
+gfw,311002,Cerrado,2011,other,0,2,1488
+gfw,311003,Cerrado,2011,other,0,3,698
+gfw,311009,Cerrado,2011,other,0,9,14509
+gfw,311010,Cerrado,2011,other,1,0,10430
+gfw,311011,Cerrado,2011,other,1,1,2897
+gfw,311012,Cerrado,2011,other,1,2,3135
+gfw,311013,Cerrado,2011,other,1,3,1545
+gfw,311019,Cerrado,2011,other,1,9,66656
+gfw,311100,Cerrado,2011,natural,0,0,4347
+gfw,311101,Cerrado,2011,natural,0,1,29514
+gfw,311102,Cerrado,2011,natural,0,2,14946
+gfw,311103,Cerrado,2011,natural,0,3,5280
+gfw,311109,Cerrado,2011,natural,0,9,26259
+gfw,311110,Cerrado,2011,natural,1,0,6620
+gfw,311111,Cerrado,2011,natural,1,1,48025
+gfw,311112,Cerrado,2011,natural,1,2,20980
+gfw,311113,Cerrado,2011,natural,1,3,10749
+gfw,311119,Cerrado,2011,natural,1,9,242947
+gfw,311200,Cerrado,2011,planted forest,0,0,1
+gfw,311201,Cerrado,2011,planted forest,0,1,5
+gfw,311202,Cerrado,2011,planted forest,0,2,55
+gfw,311203,Cerrado,2011,planted forest,0,3,83
+gfw,311209,Cerrado,2011,planted forest,0,9,23287
+gfw,311210,Cerrado,2011,planted forest,1,0,30
+gfw,311211,Cerrado,2011,planted forest,1,1,168
+gfw,311212,Cerrado,2011,planted forest,1,2,142
+gfw,311213,Cerrado,2011,planted forest,1,3,324
+gfw,311219,Cerrado,2011,planted forest,1,9,66022
+gfw,312000,Cerrado,2012,other,0,0,32299
+gfw,312001,Cerrado,2012,other,0,1,3572
+gfw,312002,Cerrado,2012,other,0,2,2440
+gfw,312003,Cerrado,2012,other,0,3,1708
+gfw,312009,Cerrado,2012,other,0,9,27411
+gfw,312010,Cerrado,2012,other,1,0,29279
+gfw,312011,Cerrado,2012,other,1,1,6998
+gfw,312012,Cerrado,2012,other,1,2,5622
+gfw,312013,Cerrado,2012,other,1,3,4233
+gfw,312019,Cerrado,2012,other,1,9,119196
+gfw,312100,Cerrado,2012,natural,0,0,25405
+gfw,312101,Cerrado,2012,natural,0,1,28966
+gfw,312102,Cerrado,2012,natural,0,2,19197
+gfw,312103,Cerrado,2012,natural,0,3,14384
+gfw,312109,Cerrado,2012,natural,0,9,55964
+gfw,312110,Cerrado,2012,natural,1,0,33333
+gfw,312111,Cerrado,2012,natural,1,1,31599
+gfw,312112,Cerrado,2012,natural,1,2,27054
+gfw,312113,Cerrado,2012,natural,1,3,31983
+gfw,312119,Cerrado,2012,natural,1,9,453926
+gfw,312200,Cerrado,2012,planted forest,0,0,6
+gfw,312201,Cerrado,2012,planted forest,0,1,11
+gfw,312202,Cerrado,2012,planted forest,0,2,80
+gfw,312203,Cerrado,2012,planted forest,0,3,168
+gfw,312209,Cerrado,2012,planted forest,0,9,56749
+gfw,312210,Cerrado,2012,planted forest,1,0,27
+gfw,312211,Cerrado,2012,planted forest,1,1,54
+gfw,312212,Cerrado,2012,planted forest,1,2,242
+gfw,312213,Cerrado,2012,planted forest,1,3,438
+gfw,312219,Cerrado,2012,planted forest,1,9,77545
+gfw,313000,Cerrado,2013,other,0,0,11260
+gfw,313001,Cerrado,2013,other,0,1,2057
+gfw,313002,Cerrado,2013,other,0,2,3285
+gfw,313003,Cerrado,2013,other,0,3,962
+gfw,313009,Cerrado,2013,other,0,9,29709
+gfw,313010,Cerrado,2013,other,1,0,5587
+gfw,313011,Cerrado,2013,other,1,1,689
+gfw,313012,Cerrado,2013,other,1,2,2363
+gfw,313013,Cerrado,2013,other,1,3,685
+gfw,313019,Cerrado,2013,other,1,9,25851
+gfw,313100,Cerrado,2013,natural,0,0,8073
+gfw,313101,Cerrado,2013,natural,0,1,17403
+gfw,313102,Cerrado,2013,natural,0,2,24553
+gfw,313103,Cerrado,2013,natural,0,3,4396
+gfw,313109,Cerrado,2013,natural,0,9,80693
+gfw,313110,Cerrado,2013,natural,1,0,1873
+gfw,313111,Cerrado,2013,natural,1,1,13350
+gfw,313112,Cerrado,2013,natural,1,2,38850
+gfw,313113,Cerrado,2013,natural,1,3,12154
+gfw,313119,Cerrado,2013,natural,1,9,437995
+gfw,313200,Cerrado,2013,planted forest,0,0,4
+gfw,313201,Cerrado,2013,planted forest,0,1,74
+gfw,313202,Cerrado,2013,planted forest,0,2,268
+gfw,313203,Cerrado,2013,planted forest,0,3,179
+gfw,313209,Cerrado,2013,planted forest,0,9,100112
+gfw,313210,Cerrado,2013,planted forest,1,0,1
+gfw,313211,Cerrado,2013,planted forest,1,1,18
+gfw,313212,Cerrado,2013,planted forest,1,2,152
+gfw,313213,Cerrado,2013,planted forest,1,3,140
+gfw,313219,Cerrado,2013,planted forest,1,9,28279
+gfw,314000,Cerrado,2014,other,0,0,15771
+gfw,314001,Cerrado,2014,other,0,1,3584
+gfw,314002,Cerrado,2014,other,0,2,2322
+gfw,314003,Cerrado,2014,other,0,3,1616
+gfw,314009,Cerrado,2014,other,0,9,46408
+gfw,314010,Cerrado,2014,other,1,0,6443
+gfw,314011,Cerrado,2014,other,1,1,3377
+gfw,314012,Cerrado,2014,other,1,2,2425
+gfw,314013,Cerrado,2014,other,1,3,1511
+gfw,314019,Cerrado,2014,other,1,9,58078
+gfw,314100,Cerrado,2014,natural,0,0,3170
+gfw,314101,Cerrado,2014,natural,0,1,18488
+gfw,314102,Cerrado,2014,natural,0,2,12978
+gfw,314103,Cerrado,2014,natural,0,3,12273
+gfw,314109,Cerrado,2014,natural,0,9,130598
+gfw,314110,Cerrado,2014,natural,1,0,1792
+gfw,314111,Cerrado,2014,natural,1,1,22587
+gfw,314112,Cerrado,2014,natural,1,2,22639
+gfw,314113,Cerrado,2014,natural,1,3,20066
+gfw,314119,Cerrado,2014,natural,1,9,558440
+gfw,314200,Cerrado,2014,planted forest,0,0,101
+gfw,314201,Cerrado,2014,planted forest,0,1,406
+gfw,314202,Cerrado,2014,planted forest,0,2,341
+gfw,314203,Cerrado,2014,planted forest,0,3,454
+gfw,314209,Cerrado,2014,planted forest,0,9,135225
+gfw,314210,Cerrado,2014,planted forest,1,0,7
+gfw,314211,Cerrado,2014,planted forest,1,1,39
+gfw,314212,Cerrado,2014,planted forest,1,2,126
+gfw,314213,Cerrado,2014,planted forest,1,3,274
+gfw,314219,Cerrado,2014,planted forest,1,9,27823
+gfw,315000,Cerrado,2015,other,0,0,9516
+gfw,315001,Cerrado,2015,other,0,1,1832
+gfw,315002,Cerrado,2015,other,0,2,2609
+gfw,315003,Cerrado,2015,other,0,3,1171
+gfw,315009,Cerrado,2015,other,0,9,39177
+gfw,315010,Cerrado,2015,other,1,0,3868
+gfw,315011,Cerrado,2015,other,1,1,1470
+gfw,315012,Cerrado,2015,other,1,2,1701
+gfw,315013,Cerrado,2015,other,1,3,781
+gfw,315019,Cerrado,2015,other,1,9,42497
+gfw,315100,Cerrado,2015,natural,0,0,1354
+gfw,315101,Cerrado,2015,natural,0,1,4844
+gfw,315102,Cerrado,2015,natural,0,2,14440
+gfw,315103,Cerrado,2015,natural,0,3,6998
+gfw,315109,Cerrado,2015,natural,0,9,113418
+gfw,315110,Cerrado,2015,natural,1,0,833
+gfw,315111,Cerrado,2015,natural,1,1,7370
+gfw,315112,Cerrado,2015,natural,1,2,20322
+gfw,315113,Cerrado,2015,natural,1,3,10673
+gfw,315119,Cerrado,2015,natural,1,9,490742
+gfw,315200,Cerrado,2015,planted forest,0,0,36
+gfw,315201,Cerrado,2015,planted forest,0,1,148
+gfw,315202,Cerrado,2015,planted forest,0,2,508
+gfw,315203,Cerrado,2015,planted forest,0,3,1169
+gfw,315209,Cerrado,2015,planted forest,0,9,129407
+gfw,315210,Cerrado,2015,planted forest,1,0,5
+gfw,315211,Cerrado,2015,planted forest,1,1,9
+gfw,315212,Cerrado,2015,planted forest,1,2,296
+gfw,315213,Cerrado,2015,planted forest,1,3,197
+gfw,315219,Cerrado,2015,planted forest,1,9,18522
+gfw,316000,Cerrado,2016,other,0,0,16048
+gfw,316001,Cerrado,2016,other,0,1,2753
+gfw,316002,Cerrado,2016,other,0,2,2444
+gfw,316003,Cerrado,2016,other,0,3,1018
+gfw,316009,Cerrado,2016,other,0,9,63273
+gfw,316010,Cerrado,2016,other,1,0,9331
+gfw,316011,Cerrado,2016,other,1,1,1641
+gfw,316012,Cerrado,2016,other,1,2,1685
+gfw,316013,Cerrado,2016,other,1,3,716
+gfw,316019,Cerrado,2016,other,1,9,68706
+gfw,316100,Cerrado,2016,natural,0,0,1134
+gfw,316101,Cerrado,2016,natural,0,1,6424
+gfw,316102,Cerrado,2016,natural,0,2,12111
+gfw,316103,Cerrado,2016,natural,0,3,5728
+gfw,316109,Cerrado,2016,natural,0,9,165149
+gfw,316110,Cerrado,2016,natural,1,0,1439
+gfw,316111,Cerrado,2016,natural,1,1,6877
+gfw,316112,Cerrado,2016,natural,1,2,15422
+gfw,316113,Cerrado,2016,natural,1,3,10258
+gfw,316119,Cerrado,2016,natural,1,9,788273
+gfw,316200,Cerrado,2016,planted forest,0,0,48
+gfw,316201,Cerrado,2016,planted forest,0,1,231
+gfw,316202,Cerrado,2016,planted forest,0,2,516
+gfw,316203,Cerrado,2016,planted forest,0,3,935
+gfw,316209,Cerrado,2016,planted forest,0,9,178017
+gfw,316210,Cerrado,2016,planted forest,1,0,6
+gfw,316211,Cerrado,2016,planted forest,1,1,35
+gfw,316212,Cerrado,2016,planted forest,1,2,352
+gfw,316213,Cerrado,2016,planted forest,1,3,206
+gfw,316219,Cerrado,2016,planted forest,1,9,26599
+gfw,317000,Cerrado,2017,other,0,0,14665
+gfw,317001,Cerrado,2017,other,0,1,1605
+gfw,317002,Cerrado,2017,other,0,2,2148
+gfw,317003,Cerrado,2017,other,0,3,920
+gfw,317009,Cerrado,2017,other,0,9,59384
+gfw,317010,Cerrado,2017,other,1,0,4534
+gfw,317011,Cerrado,2017,other,1,1,608
+gfw,317012,Cerrado,2017,other,1,2,1024
+gfw,317013,Cerrado,2017,other,1,3,374
+gfw,317019,Cerrado,2017,other,1,9,46254
+gfw,317100,Cerrado,2017,natural,0,0,290
+gfw,317101,Cerrado,2017,natural,0,1,4225
+gfw,317102,Cerrado,2017,natural,0,2,16074
+gfw,317103,Cerrado,2017,natural,0,3,4032
+gfw,317109,Cerrado,2017,natural,0,9,141618
+gfw,317110,Cerrado,2017,natural,1,0,462
+gfw,317111,Cerrado,2017,natural,1,1,5141
+gfw,317112,Cerrado,2017,natural,1,2,14470
+gfw,317113,Cerrado,2017,natural,1,3,6032
+gfw,317119,Cerrado,2017,natural,1,9,761802
+gfw,317200,Cerrado,2017,planted forest,0,0,19
+gfw,317201,Cerrado,2017,planted forest,0,1,225
+gfw,317202,Cerrado,2017,planted forest,0,2,451
+gfw,317203,Cerrado,2017,planted forest,0,3,882
+gfw,317209,Cerrado,2017,planted forest,0,9,181071
+gfw,317210,Cerrado,2017,planted forest,1,0,12
+gfw,317211,Cerrado,2017,planted forest,1,1,29
+gfw,317212,Cerrado,2017,planted forest,1,2,447
+gfw,317213,Cerrado,2017,planted forest,1,3,129
+gfw,317219,Cerrado,2017,planted forest,1,9,24897
+gfw,318000,Cerrado,2018,other,0,0,12108
+gfw,318001,Cerrado,2018,other,0,1,1610
+gfw,318002,Cerrado,2018,other,0,2,1481
+gfw,318003,Cerrado,2018,other,0,3,94
+gfw,318009,Cerrado,2018,other,0,9,57288
+gfw,318010,Cerrado,2018,other,1,0,3943
+gfw,318011,Cerrado,2018,other,1,1,703
+gfw,318012,Cerrado,2018,other,1,2,603
+gfw,318013,Cerrado,2018,other,1,3,24
+gfw,318019,Cerrado,2018,other,1,9,39846
+gfw,318100,Cerrado,2018,natural,0,0,309
+gfw,318101,Cerrado,2018,natural,0,1,6157
+gfw,318102,Cerrado,2018,natural,0,2,10855
+gfw,318103,Cerrado,2018,natural,0,3,143
+gfw,318109,Cerrado,2018,natural,0,9,132758
+gfw,318110,Cerrado,2018,natural,1,0,239
+gfw,318111,Cerrado,2018,natural,1,1,4079
+gfw,318112,Cerrado,2018,natural,1,2,9259
+gfw,318113,Cerrado,2018,natural,1,3,225
+gfw,318119,Cerrado,2018,natural,1,9,568889
+gfw,318200,Cerrado,2018,planted forest,0,0,20
+gfw,318201,Cerrado,2018,planted forest,0,1,134
+gfw,318202,Cerrado,2018,planted forest,0,2,621
+gfw,318203,Cerrado,2018,planted forest,0,3,164
+gfw,318209,Cerrado,2018,planted forest,0,9,173947
+gfw,318210,Cerrado,2018,planted forest,1,0,2
+gfw,318211,Cerrado,2018,planted forest,1,1,125
+gfw,318212,Cerrado,2018,planted forest,1,2,78
+gfw,318213,Cerrado,2018,planted forest,1,3,29
+gfw,318219,Cerrado,2018,planted forest,1,9,20522
+gfw,319000,Cerrado,2019,other,0,0,15502
+gfw,319001,Cerrado,2019,other,0,1,1620
+gfw,319002,Cerrado,2019,other,0,2,151
+gfw,319003,Cerrado,2019,other,0,3,111
+gfw,319009,Cerrado,2019,other,0,9,59501
+gfw,319010,Cerrado,2019,other,1,0,4406
+gfw,319011,Cerrado,2019,other,1,1,564
+gfw,319012,Cerrado,2019,other,1,2,43
+gfw,319013,Cerrado,2019,other,1,3,29
+gfw,319019,Cerrado,2019,other,1,9,35653
+gfw,319100,Cerrado,2019,natural,0,0,559
+gfw,319101,Cerrado,2019,natural,0,1,3938
+gfw,319102,Cerrado,2019,natural,0,2,307
+gfw,319103,Cerrado,2019,natural,0,3,165
+gfw,319109,Cerrado,2019,natural,0,9,135071
+gfw,319110,Cerrado,2019,natural,1,0,452
+gfw,319111,Cerrado,2019,natural,1,1,4155
+gfw,319112,Cerrado,2019,natural,1,2,170
+gfw,319113,Cerrado,2019,natural,1,3,153
+gfw,319119,Cerrado,2019,natural,1,9,481978
+gfw,319200,Cerrado,2019,planted forest,0,0,12
+gfw,319201,Cerrado,2019,planted forest,0,1,298
+gfw,319202,Cerrado,2019,planted forest,0,2,96
+gfw,319203,Cerrado,2019,planted forest,0,3,54
+gfw,319209,Cerrado,2019,planted forest,0,9,160969
+gfw,319210,Cerrado,2019,planted forest,1,0,2
+gfw,319211,Cerrado,2019,planted forest,1,1,24
+gfw,319212,Cerrado,2019,planted forest,1,2,10
+gfw,319213,Cerrado,2019,planted forest,1,3,3
+gfw,319219,Cerrado,2019,planted forest,1,9,16929
+gfw,320000,Cerrado,2020,other,0,0,20155
+gfw,320001,Cerrado,2020,other,0,1,118
+gfw,320002,Cerrado,2020,other,0,2,165
+gfw,320003,Cerrado,2020,other,0,3,100
+gfw,320009,Cerrado,2020,other,0,9,70485
+gfw,320010,Cerrado,2020,other,1,0,4409
+gfw,320011,Cerrado,2020,other,1,1,67
+gfw,320012,Cerrado,2020,other,1,2,55
+gfw,320013,Cerrado,2020,other,1,3,27
+gfw,320019,Cerrado,2020,other,1,9,41998
+gfw,320100,Cerrado,2020,natural,0,0,465
+gfw,320101,Cerrado,2020,natural,0,1,898
+gfw,320102,Cerrado,2020,natural,0,2,460
+gfw,320103,Cerrado,2020,natural,0,3,393
+gfw,320109,Cerrado,2020,natural,0,9,153006
+gfw,320110,Cerrado,2020,natural,1,0,453
+gfw,320111,Cerrado,2020,natural,1,1,743
+gfw,320112,Cerrado,2020,natural,1,2,732
+gfw,320113,Cerrado,2020,natural,1,3,524
+gfw,320119,Cerrado,2020,natural,1,9,533111
+gfw,320200,Cerrado,2020,planted forest,0,0,9
+gfw,320201,Cerrado,2020,planted forest,0,1,11
+gfw,320202,Cerrado,2020,planted forest,0,2,48
+gfw,320203,Cerrado,2020,planted forest,0,3,7
+gfw,320209,Cerrado,2020,planted forest,0,9,162064
+gfw,320210,Cerrado,2020,planted forest,1,0,1
+gfw,320211,Cerrado,2020,planted forest,1,1,5
+gfw,320212,Cerrado,2020,planted forest,1,2,1
+gfw,320213,Cerrado,2020,planted forest,1,3,1
+gfw,320219,Cerrado,2020,planted forest,1,9,15362
+gfw,321000,Cerrado,2021,other,0,0,14972
+gfw,321001,Cerrado,2021,other,0,1,298
+gfw,321002,Cerrado,2021,other,0,2,142
+gfw,321009,Cerrado,2021,other,0,9,94141
+gfw,321010,Cerrado,2021,other,1,0,2207
+gfw,321011,Cerrado,2021,other,1,1,82
+gfw,321012,Cerrado,2021,other,1,2,31
+gfw,321019,Cerrado,2021,other,1,9,59146
+gfw,321100,Cerrado,2021,natural,0,0,396
+gfw,321101,Cerrado,2021,natural,0,1,2284
+gfw,321102,Cerrado,2021,natural,0,2,822
+gfw,321109,Cerrado,2021,natural,0,9,163232
+gfw,321110,Cerrado,2021,natural,1,0,196
+gfw,321111,Cerrado,2021,natural,1,1,548
+gfw,321112,Cerrado,2021,natural,1,2,450
+gfw,321119,Cerrado,2021,natural,1,9,492197
+gfw,321200,Cerrado,2021,planted forest,0,0,6
+gfw,321201,Cerrado,2021,planted forest,0,1,4
+gfw,321202,Cerrado,2021,planted forest,0,2,11
+gfw,321209,Cerrado,2021,planted forest,0,9,156596
+gfw,321210,Cerrado,2021,planted forest,1,0,1
+gfw,321211,Cerrado,2021,planted forest,1,1,0
+gfw,321212,Cerrado,2021,planted forest,1,2,0
+gfw,321219,Cerrado,2021,planted forest,1,9,13218
+gfw,322000,Cerrado,2022,other,0,0,19850
+gfw,322001,Cerrado,2022,other,0,1,507
+gfw,322009,Cerrado,2022,other,0,9,114137
+gfw,322010,Cerrado,2022,other,1,0,2704
+gfw,322011,Cerrado,2022,other,1,1,102
+gfw,322019,Cerrado,2022,other,1,9,72086
+gfw,322100,Cerrado,2022,natural,0,0,617
+gfw,322101,Cerrado,2022,natural,0,1,4401
+gfw,322109,Cerrado,2022,natural,0,9,230826
+gfw,322110,Cerrado,2022,natural,1,0,181
+gfw,322111,Cerrado,2022,natural,1,1,1003
+gfw,322119,Cerrado,2022,natural,1,9,586806
+gfw,322200,Cerrado,2022,planted forest,0,0,3
+gfw,322201,Cerrado,2022,planted forest,0,1,14
+gfw,322209,Cerrado,2022,planted forest,0,9,117613
+gfw,322210,Cerrado,2022,planted forest,1,0,0
+gfw,322211,Cerrado,2022,planted forest,1,1,0
+gfw,322219,Cerrado,2022,planted forest,1,9,11576
+gfw,323000,Cerrado,2023,other,0,0,29665
+gfw,323009,Cerrado,2023,other,0,9,204646
+gfw,323010,Cerrado,2023,other,1,0,3648
+gfw,323019,Cerrado,2023,other,1,9,83626
+gfw,323100,Cerrado,2023,natural,0,0,2649
+gfw,323109,Cerrado,2023,natural,0,9,395755
+gfw,323110,Cerrado,2023,natural,1,0,604
+gfw,323119,Cerrado,2023,natural,1,9,642759
+gfw,323200,Cerrado,2023,planted forest,0,0,3
+gfw,323209,Cerrado,2023,planted forest,0,9,111745
+gfw,323210,Cerrado,2023,planted forest,1,0,0
+gfw,323219,Cerrado,2023,planted forest,1,9,9293
+gfw,410000,Mata Atlântica,2010,other,0,0,3076
+gfw,410001,Mata Atlântica,2010,other,0,1,361
+gfw,410002,Mata Atlântica,2010,other,0,2,309
+gfw,410003,Mata Atlântica,2010,other,0,3,164
+gfw,410009,Mata Atlântica,2010,other,0,9,9367
+gfw,410010,Mata Atlântica,2010,other,1,0,13135
+gfw,410011,Mata Atlântica,2010,other,1,1,1704
+gfw,410012,Mata Atlântica,2010,other,1,2,1936
+gfw,410013,Mata Atlântica,2010,other,1,3,1466
+gfw,410019,Mata Atlântica,2010,other,1,9,78692
+gfw,410100,Mata Atlântica,2010,natural,0,0,4
+gfw,410101,Mata Atlântica,2010,natural,0,1,14
+gfw,410102,Mata Atlântica,2010,natural,0,2,6
+gfw,410103,Mata Atlântica,2010,natural,0,3,4
+gfw,410109,Mata Atlântica,2010,natural,0,9,879
+gfw,410110,Mata Atlântica,2010,natural,1,0,220
+gfw,410111,Mata Atlântica,2010,natural,1,1,530
+gfw,410112,Mata Atlântica,2010,natural,1,2,1092
+gfw,410113,Mata Atlântica,2010,natural,1,3,1267
+gfw,410119,Mata Atlântica,2010,natural,1,9,74055
+gfw,410200,Mata Atlântica,2010,planted forest,0,0,0
+gfw,410201,Mata Atlântica,2010,planted forest,0,1,0
+gfw,410202,Mata Atlântica,2010,planted forest,0,2,0
+gfw,410203,Mata Atlântica,2010,planted forest,0,3,0
+gfw,410209,Mata Atlântica,2010,planted forest,0,9,250
+gfw,410210,Mata Atlântica,2010,planted forest,1,0,23
+gfw,410211,Mata Atlântica,2010,planted forest,1,1,47
+gfw,410212,Mata Atlântica,2010,planted forest,1,2,141
+gfw,410213,Mata Atlântica,2010,planted forest,1,3,322
+gfw,410219,Mata Atlântica,2010,planted forest,1,9,103557
+gfw,411000,Mata Atlântica,2011,other,0,0,2140
+gfw,411001,Mata Atlântica,2011,other,0,1,282
+gfw,411002,Mata Atlântica,2011,other,0,2,191
+gfw,411003,Mata Atlântica,2011,other,0,3,138
+gfw,411009,Mata Atlântica,2011,other,0,9,9804
+gfw,411010,Mata Atlântica,2011,other,1,0,9298
+gfw,411011,Mata Atlântica,2011,other,1,1,1192
+gfw,411012,Mata Atlântica,2011,other,1,2,1537
+gfw,411013,Mata Atlântica,2011,other,1,3,846
+gfw,411019,Mata Atlântica,2011,other,1,9,57596
+gfw,411100,Mata Atlântica,2011,natural,0,0,18
+gfw,411101,Mata Atlântica,2011,natural,0,1,7
+gfw,411102,Mata Atlântica,2011,natural,0,2,10
+gfw,411103,Mata Atlântica,2011,natural,0,3,18
+gfw,411109,Mata Atlântica,2011,natural,0,9,1514
+gfw,411110,Mata Atlântica,2011,natural,1,0,158
+gfw,411111,Mata Atlântica,2011,natural,1,1,288
+gfw,411112,Mata Atlântica,2011,natural,1,2,1154
+gfw,411113,Mata Atlântica,2011,natural,1,3,702
+gfw,411119,Mata Atlântica,2011,natural,1,9,57054
+gfw,411200,Mata Atlântica,2011,planted forest,0,0,22
+gfw,411201,Mata Atlântica,2011,planted forest,0,1,5
+gfw,411202,Mata Atlântica,2011,planted forest,0,2,19
+gfw,411203,Mata Atlântica,2011,planted forest,0,3,11
+gfw,411209,Mata Atlântica,2011,planted forest,0,9,19016
+gfw,411210,Mata Atlântica,2011,planted forest,1,0,21
+gfw,411211,Mata Atlântica,2011,planted forest,1,1,58
+gfw,411212,Mata Atlântica,2011,planted forest,1,2,282
+gfw,411213,Mata Atlântica,2011,planted forest,1,3,314
+gfw,411219,Mata Atlântica,2011,planted forest,1,9,101215
+gfw,412000,Mata Atlântica,2012,other,0,0,6008
+gfw,412001,Mata Atlântica,2012,other,0,1,723
+gfw,412002,Mata Atlântica,2012,other,0,2,674
+gfw,412003,Mata Atlântica,2012,other,0,3,340
+gfw,412009,Mata Atlântica,2012,other,0,9,21905
+gfw,412010,Mata Atlântica,2012,other,1,0,18556
+gfw,412011,Mata Atlântica,2012,other,1,1,2267
+gfw,412012,Mata Atlântica,2012,other,1,2,2196
+gfw,412013,Mata Atlântica,2012,other,1,3,1721
+gfw,412019,Mata Atlântica,2012,other,1,9,86336
+gfw,412100,Mata Atlântica,2012,natural,0,0,17
+gfw,412101,Mata Atlântica,2012,natural,0,1,86
+gfw,412102,Mata Atlântica,2012,natural,0,2,89
+gfw,412103,Mata Atlântica,2012,natural,0,3,80
+gfw,412109,Mata Atlântica,2012,natural,0,9,4739
+gfw,412110,Mata Atlântica,2012,natural,1,0,391
+gfw,412111,Mata Atlântica,2012,natural,1,1,1075
+gfw,412112,Mata Atlântica,2012,natural,1,2,1817
+gfw,412113,Mata Atlântica,2012,natural,1,3,2467
+gfw,412119,Mata Atlântica,2012,natural,1,9,101333
+gfw,412200,Mata Atlântica,2012,planted forest,0,0,2
+gfw,412201,Mata Atlântica,2012,planted forest,0,1,22
+gfw,412202,Mata Atlântica,2012,planted forest,0,2,44
+gfw,412203,Mata Atlântica,2012,planted forest,0,3,74
+gfw,412209,Mata Atlântica,2012,planted forest,0,9,24658
+gfw,412210,Mata Atlântica,2012,planted forest,1,0,36
+gfw,412211,Mata Atlântica,2012,planted forest,1,1,132
+gfw,412212,Mata Atlântica,2012,planted forest,1,2,500
+gfw,412213,Mata Atlântica,2012,planted forest,1,3,1216
+gfw,412219,Mata Atlântica,2012,planted forest,1,9,145827
+gfw,413000,Mata Atlântica,2013,other,0,0,8907
+gfw,413001,Mata Atlântica,2013,other,0,1,1059
+gfw,413002,Mata Atlântica,2013,other,0,2,1280
+gfw,413003,Mata Atlântica,2013,other,0,3,389
+gfw,413009,Mata Atlântica,2013,other,0,9,36684
+gfw,413010,Mata Atlântica,2013,other,1,0,7885
+gfw,413011,Mata Atlântica,2013,other,1,1,1309
+gfw,413012,Mata Atlântica,2013,other,1,2,2581
+gfw,413013,Mata Atlântica,2013,other,1,3,457
+gfw,413019,Mata Atlântica,2013,other,1,9,40923
+gfw,413100,Mata Atlântica,2013,natural,0,0,89
+gfw,413101,Mata Atlântica,2013,natural,0,1,184
+gfw,413102,Mata Atlântica,2013,natural,0,2,324
+gfw,413103,Mata Atlântica,2013,natural,0,3,86
+gfw,413109,Mata Atlântica,2013,natural,0,9,14566
+gfw,413110,Mata Atlântica,2013,natural,1,0,364
+gfw,413111,Mata Atlântica,2013,natural,1,1,1173
+gfw,413112,Mata Atlântica,2013,natural,1,2,4217
+gfw,413113,Mata Atlântica,2013,natural,1,3,775
+gfw,413119,Mata Atlântica,2013,natural,1,9,87185
+gfw,413200,Mata Atlântica,2013,planted forest,0,0,16
+gfw,413201,Mata Atlântica,2013,planted forest,0,1,110
+gfw,413202,Mata Atlântica,2013,planted forest,0,2,533
+gfw,413203,Mata Atlântica,2013,planted forest,0,3,257
+gfw,413209,Mata Atlântica,2013,planted forest,0,9,78630
+gfw,413210,Mata Atlântica,2013,planted forest,1,0,23
+gfw,413211,Mata Atlântica,2013,planted forest,1,1,95
+gfw,413212,Mata Atlântica,2013,planted forest,1,2,1273
+gfw,413213,Mata Atlântica,2013,planted forest,1,3,412
+gfw,413219,Mata Atlântica,2013,planted forest,1,9,87759
+gfw,414000,Mata Atlântica,2014,other,0,0,15607
+gfw,414001,Mata Atlântica,2014,other,0,1,1504
+gfw,414002,Mata Atlântica,2014,other,0,2,897
+gfw,414003,Mata Atlântica,2014,other,0,3,560
+gfw,414009,Mata Atlântica,2014,other,0,9,61530
+gfw,414010,Mata Atlântica,2014,other,1,0,14190
+gfw,414011,Mata Atlântica,2014,other,1,1,3791
+gfw,414012,Mata Atlântica,2014,other,1,2,1384
+gfw,414013,Mata Atlântica,2014,other,1,3,724
+gfw,414019,Mata Atlântica,2014,other,1,9,90618
+gfw,414100,Mata Atlântica,2014,natural,0,0,195
+gfw,414101,Mata Atlântica,2014,natural,0,1,330
+gfw,414102,Mata Atlântica,2014,natural,0,2,185
+gfw,414103,Mata Atlântica,2014,natural,0,3,141
+gfw,414109,Mata Atlântica,2014,natural,0,9,26789
+gfw,414110,Mata Atlântica,2014,natural,1,0,878
+gfw,414111,Mata Atlântica,2014,natural,1,1,3302
+gfw,414112,Mata Atlântica,2014,natural,1,2,2301
+gfw,414113,Mata Atlântica,2014,natural,1,3,1159
+gfw,414119,Mata Atlântica,2014,natural,1,9,167169
+gfw,414200,Mata Atlântica,2014,planted forest,0,0,33
+gfw,414201,Mata Atlântica,2014,planted forest,0,1,202
+gfw,414202,Mata Atlântica,2014,planted forest,0,2,224
+gfw,414203,Mata Atlântica,2014,planted forest,0,3,228
+gfw,414209,Mata Atlântica,2014,planted forest,0,9,103444
+gfw,414210,Mata Atlântica,2014,planted forest,1,0,28
+gfw,414211,Mata Atlântica,2014,planted forest,1,1,352
+gfw,414212,Mata Atlântica,2014,planted forest,1,2,341
+gfw,414213,Mata Atlântica,2014,planted forest,1,3,345
+gfw,414219,Mata Atlântica,2014,planted forest,1,9,99620
+gfw,415000,Mata Atlântica,2015,other,0,0,8238
+gfw,415001,Mata Atlântica,2015,other,0,1,684
+gfw,415002,Mata Atlântica,2015,other,0,2,654
+gfw,415003,Mata Atlântica,2015,other,0,3,324
+gfw,415009,Mata Atlântica,2015,other,0,9,42018
+gfw,415010,Mata Atlântica,2015,other,1,0,7248
+gfw,415011,Mata Atlântica,2015,other,1,1,1127
+gfw,415012,Mata Atlântica,2015,other,1,2,806
+gfw,415013,Mata Atlântica,2015,other,1,3,524
+gfw,415019,Mata Atlântica,2015,other,1,9,44754
+gfw,415100,Mata Atlântica,2015,natural,0,0,120
+gfw,415101,Mata Atlântica,2015,natural,0,1,166
+gfw,415102,Mata Atlântica,2015,natural,0,2,234
+gfw,415103,Mata Atlântica,2015,natural,0,3,110
+gfw,415109,Mata Atlântica,2015,natural,0,9,20865
+gfw,415110,Mata Atlântica,2015,natural,1,0,442
+gfw,415111,Mata Atlântica,2015,natural,1,1,1133
+gfw,415112,Mata Atlântica,2015,natural,1,2,1610
+gfw,415113,Mata Atlântica,2015,natural,1,3,1049
+gfw,415119,Mata Atlântica,2015,natural,1,9,109156
+gfw,415200,Mata Atlântica,2015,planted forest,0,0,41
+gfw,415201,Mata Atlântica,2015,planted forest,0,1,53
+gfw,415202,Mata Atlântica,2015,planted forest,0,2,186
+gfw,415203,Mata Atlântica,2015,planted forest,0,3,302
+gfw,415209,Mata Atlântica,2015,planted forest,0,9,92541
+gfw,415210,Mata Atlântica,2015,planted forest,1,0,27
+gfw,415211,Mata Atlântica,2015,planted forest,1,1,57
+gfw,415212,Mata Atlântica,2015,planted forest,1,2,278
+gfw,415213,Mata Atlântica,2015,planted forest,1,3,323
+gfw,415219,Mata Atlântica,2015,planted forest,1,9,72662
+gfw,416000,Mata Atlântica,2016,other,0,0,14735
+gfw,416001,Mata Atlântica,2016,other,0,1,885
+gfw,416002,Mata Atlântica,2016,other,0,2,1179
+gfw,416003,Mata Atlântica,2016,other,0,3,577
+gfw,416009,Mata Atlântica,2016,other,0,9,67830
+gfw,416010,Mata Atlântica,2016,other,1,0,11919
+gfw,416011,Mata Atlântica,2016,other,1,1,1389
+gfw,416012,Mata Atlântica,2016,other,1,2,1589
+gfw,416013,Mata Atlântica,2016,other,1,3,1269
+gfw,416019,Mata Atlântica,2016,other,1,9,87888
+gfw,416100,Mata Atlântica,2016,natural,0,0,104
+gfw,416101,Mata Atlântica,2016,natural,0,1,168
+gfw,416102,Mata Atlântica,2016,natural,0,2,246
+gfw,416103,Mata Atlântica,2016,natural,0,3,169
+gfw,416109,Mata Atlântica,2016,natural,0,9,29924
+gfw,416110,Mata Atlântica,2016,natural,1,0,561
+gfw,416111,Mata Atlântica,2016,natural,1,1,1219
+gfw,416112,Mata Atlântica,2016,natural,1,2,2121
+gfw,416113,Mata Atlântica,2016,natural,1,3,2245
+gfw,416119,Mata Atlântica,2016,natural,1,9,212194
+gfw,416200,Mata Atlântica,2016,planted forest,0,0,58
+gfw,416201,Mata Atlântica,2016,planted forest,0,1,133
+gfw,416202,Mata Atlântica,2016,planted forest,0,2,349
+gfw,416203,Mata Atlântica,2016,planted forest,0,3,587
+gfw,416209,Mata Atlântica,2016,planted forest,0,9,108683
+gfw,416210,Mata Atlântica,2016,planted forest,1,0,37
+gfw,416211,Mata Atlântica,2016,planted forest,1,1,120
+gfw,416212,Mata Atlântica,2016,planted forest,1,2,406
+gfw,416213,Mata Atlântica,2016,planted forest,1,3,709
+gfw,416219,Mata Atlântica,2016,planted forest,1,9,104166
+gfw,417000,Mata Atlântica,2017,other,0,0,25712
+gfw,417001,Mata Atlântica,2017,other,0,1,1417
+gfw,417002,Mata Atlântica,2017,other,0,2,1297
+gfw,417003,Mata Atlântica,2017,other,0,3,877
+gfw,417009,Mata Atlântica,2017,other,0,9,79068
+gfw,417010,Mata Atlântica,2017,other,1,0,17920
+gfw,417011,Mata Atlântica,2017,other,1,1,1651
+gfw,417012,Mata Atlântica,2017,other,1,2,2576
+gfw,417013,Mata Atlântica,2017,other,1,3,550
+gfw,417019,Mata Atlântica,2017,other,1,9,96380
+gfw,417100,Mata Atlântica,2017,natural,0,0,206
+gfw,417101,Mata Atlântica,2017,natural,0,1,219
+gfw,417102,Mata Atlântica,2017,natural,0,2,339
+gfw,417103,Mata Atlântica,2017,natural,0,3,162
+gfw,417109,Mata Atlântica,2017,natural,0,9,30757
+gfw,417110,Mata Atlântica,2017,natural,1,0,676
+gfw,417111,Mata Atlântica,2017,natural,1,1,1111
+gfw,417112,Mata Atlântica,2017,natural,1,2,3306
+gfw,417113,Mata Atlântica,2017,natural,1,3,608
+gfw,417119,Mata Atlântica,2017,natural,1,9,264692
+gfw,417200,Mata Atlântica,2017,planted forest,0,0,64
+gfw,417201,Mata Atlântica,2017,planted forest,0,1,110
+gfw,417202,Mata Atlântica,2017,planted forest,0,2,332
+gfw,417203,Mata Atlântica,2017,planted forest,0,3,415
+gfw,417209,Mata Atlântica,2017,planted forest,0,9,112292
+gfw,417210,Mata Atlântica,2017,planted forest,1,0,32
+gfw,417211,Mata Atlântica,2017,planted forest,1,1,80
+gfw,417212,Mata Atlântica,2017,planted forest,1,2,502
+gfw,417213,Mata Atlântica,2017,planted forest,1,3,209
+gfw,417219,Mata Atlântica,2017,planted forest,1,9,112105
+gfw,418000,Mata Atlântica,2018,other,0,0,10503
+gfw,418001,Mata Atlântica,2018,other,0,1,656
+gfw,418002,Mata Atlântica,2018,other,0,2,1012
+gfw,418003,Mata Atlântica,2018,other,0,3,242
+gfw,418009,Mata Atlântica,2018,other,0,9,58037
+gfw,418010,Mata Atlântica,2018,other,1,0,6829
+gfw,418011,Mata Atlântica,2018,other,1,1,673
+gfw,418012,Mata Atlântica,2018,other,1,2,586
+gfw,418013,Mata Atlântica,2018,other,1,3,159
+gfw,418019,Mata Atlântica,2018,other,1,9,53106
+gfw,418100,Mata Atlântica,2018,natural,0,0,70
+gfw,418101,Mata Atlântica,2018,natural,0,1,134
+gfw,418102,Mata Atlântica,2018,natural,0,2,222
+gfw,418103,Mata Atlântica,2018,natural,0,3,57
+gfw,418109,Mata Atlântica,2018,natural,0,9,21062
+gfw,418110,Mata Atlântica,2018,natural,1,0,198
+gfw,418111,Mata Atlântica,2018,natural,1,1,531
+gfw,418112,Mata Atlântica,2018,natural,1,2,585
+gfw,418113,Mata Atlântica,2018,natural,1,3,89
+gfw,418119,Mata Atlântica,2018,natural,1,9,138626
+gfw,418200,Mata Atlântica,2018,planted forest,0,0,50
+gfw,418201,Mata Atlântica,2018,planted forest,0,1,70
+gfw,418202,Mata Atlântica,2018,planted forest,0,2,343
+gfw,418203,Mata Atlântica,2018,planted forest,0,3,152
+gfw,418209,Mata Atlântica,2018,planted forest,0,9,86728
+gfw,418210,Mata Atlântica,2018,planted forest,1,0,19
+gfw,418211,Mata Atlântica,2018,planted forest,1,1,42
+gfw,418212,Mata Atlântica,2018,planted forest,1,2,165
+gfw,418213,Mata Atlântica,2018,planted forest,1,3,41
+gfw,418219,Mata Atlântica,2018,planted forest,1,9,89743
+gfw,419000,Mata Atlântica,2019,other,0,0,11002
+gfw,419001,Mata Atlântica,2019,other,0,1,948
+gfw,419002,Mata Atlântica,2019,other,0,2,309
+gfw,419003,Mata Atlântica,2019,other,0,3,206
+gfw,419009,Mata Atlântica,2019,other,0,9,54396
+gfw,419010,Mata Atlântica,2019,other,1,0,6052
+gfw,419011,Mata Atlântica,2019,other,1,1,437
+gfw,419012,Mata Atlântica,2019,other,1,2,172
+gfw,419013,Mata Atlântica,2019,other,1,3,143
+gfw,419019,Mata Atlântica,2019,other,1,9,46167
+gfw,419100,Mata Atlântica,2019,natural,0,0,83
+gfw,419101,Mata Atlântica,2019,natural,0,1,128
+gfw,419102,Mata Atlântica,2019,natural,0,2,60
+gfw,419103,Mata Atlântica,2019,natural,0,3,27
+gfw,419109,Mata Atlântica,2019,natural,0,9,20005
+gfw,419110,Mata Atlântica,2019,natural,1,0,159
+gfw,419111,Mata Atlântica,2019,natural,1,1,227
+gfw,419112,Mata Atlântica,2019,natural,1,2,94
+gfw,419113,Mata Atlântica,2019,natural,1,3,75
+gfw,419119,Mata Atlântica,2019,natural,1,9,116126
+gfw,419200,Mata Atlântica,2019,planted forest,0,0,56
+gfw,419201,Mata Atlântica,2019,planted forest,0,1,258
+gfw,419202,Mata Atlântica,2019,planted forest,0,2,136
+gfw,419203,Mata Atlântica,2019,planted forest,0,3,79
+gfw,419209,Mata Atlântica,2019,planted forest,0,9,82549
+gfw,419210,Mata Atlântica,2019,planted forest,1,0,22
+gfw,419211,Mata Atlântica,2019,planted forest,1,1,36
+gfw,419212,Mata Atlântica,2019,planted forest,1,2,45
+gfw,419213,Mata Atlântica,2019,planted forest,1,3,18
+gfw,419219,Mata Atlântica,2019,planted forest,1,9,78055
+gfw,420000,Mata Atlântica,2020,other,0,0,15612
+gfw,420001,Mata Atlântica,2020,other,0,1,270
+gfw,420002,Mata Atlântica,2020,other,0,2,346
+gfw,420003,Mata Atlântica,2020,other,0,3,90
+gfw,420009,Mata Atlântica,2020,other,0,9,47820
+gfw,420010,Mata Atlântica,2020,other,1,0,7710
+gfw,420011,Mata Atlântica,2020,other,1,1,181
+gfw,420012,Mata Atlântica,2020,other,1,2,201
+gfw,420013,Mata Atlântica,2020,other,1,3,64
+gfw,420019,Mata Atlântica,2020,other,1,9,44902
+gfw,420100,Mata Atlântica,2020,natural,0,0,80
+gfw,420101,Mata Atlântica,2020,natural,0,1,49
+gfw,420102,Mata Atlântica,2020,natural,0,2,43
+gfw,420103,Mata Atlântica,2020,natural,0,3,37
+gfw,420109,Mata Atlântica,2020,natural,0,9,19527
+gfw,420110,Mata Atlântica,2020,natural,1,0,188
+gfw,420111,Mata Atlântica,2020,natural,1,1,93
+gfw,420112,Mata Atlântica,2020,natural,1,2,95
+gfw,420113,Mata Atlântica,2020,natural,1,3,44
+gfw,420119,Mata Atlântica,2020,natural,1,9,120331
+gfw,420200,Mata Atlântica,2020,planted forest,0,0,73
+gfw,420201,Mata Atlântica,2020,planted forest,0,1,56
+gfw,420202,Mata Atlântica,2020,planted forest,0,2,108
+gfw,420203,Mata Atlântica,2020,planted forest,0,3,12
+gfw,420209,Mata Atlântica,2020,planted forest,0,9,70260
+gfw,420210,Mata Atlântica,2020,planted forest,1,0,13
+gfw,420211,Mata Atlântica,2020,planted forest,1,1,13
+gfw,420212,Mata Atlântica,2020,planted forest,1,2,23
+gfw,420213,Mata Atlântica,2020,planted forest,1,3,3
+gfw,420219,Mata Atlântica,2020,planted forest,1,9,71089
+gfw,421000,Mata Atlântica,2021,other,0,0,11773
+gfw,421001,Mata Atlântica,2021,other,0,1,336
+gfw,421002,Mata Atlântica,2021,other,0,2,117
+gfw,421009,Mata Atlântica,2021,other,0,9,58128
+gfw,421010,Mata Atlântica,2021,other,1,0,5011
+gfw,421011,Mata Atlântica,2021,other,1,1,200
+gfw,421012,Mata Atlântica,2021,other,1,2,56
+gfw,421019,Mata Atlântica,2021,other,1,9,47151
+gfw,421100,Mata Atlântica,2021,natural,0,0,50
+gfw,421101,Mata Atlântica,2021,natural,0,1,55
+gfw,421102,Mata Atlântica,2021,natural,0,2,34
+gfw,421109,Mata Atlântica,2021,natural,0,9,22936
+gfw,421110,Mata Atlântica,2021,natural,1,0,155
+gfw,421111,Mata Atlântica,2021,natural,1,1,144
+gfw,421112,Mata Atlântica,2021,natural,1,2,43
+gfw,421119,Mata Atlântica,2021,natural,1,9,113300
+gfw,421200,Mata Atlântica,2021,planted forest,0,0,181
+gfw,421201,Mata Atlântica,2021,planted forest,0,1,186
+gfw,421202,Mata Atlântica,2021,planted forest,0,2,17
+gfw,421209,Mata Atlântica,2021,planted forest,0,9,75922
+gfw,421210,Mata Atlântica,2021,planted forest,1,0,41
+gfw,421211,Mata Atlântica,2021,planted forest,1,1,39
+gfw,421212,Mata Atlântica,2021,planted forest,1,2,4
+gfw,421219,Mata Atlântica,2021,planted forest,1,9,77785
+gfw,422000,Mata Atlântica,2022,other,0,0,12140
+gfw,422001,Mata Atlântica,2022,other,0,1,94
+gfw,422009,Mata Atlântica,2022,other,0,9,57126
+gfw,422010,Mata Atlântica,2022,other,1,0,5008
+gfw,422011,Mata Atlântica,2022,other,1,1,55
+gfw,422019,Mata Atlântica,2022,other,1,9,47605
+gfw,422100,Mata Atlântica,2022,natural,0,0,131
+gfw,422101,Mata Atlântica,2022,natural,0,1,14
+gfw,422109,Mata Atlântica,2022,natural,0,9,22262
+gfw,422110,Mata Atlântica,2022,natural,1,0,346
+gfw,422111,Mata Atlântica,2022,natural,1,1,33
+gfw,422119,Mata Atlântica,2022,natural,1,9,114731
+gfw,422200,Mata Atlântica,2022,planted forest,0,0,160
+gfw,422201,Mata Atlântica,2022,planted forest,0,1,15
+gfw,422209,Mata Atlântica,2022,planted forest,0,9,74359
+gfw,422210,Mata Atlântica,2022,planted forest,1,0,42
+gfw,422211,Mata Atlântica,2022,planted forest,1,1,2
+gfw,422219,Mata Atlântica,2022,planted forest,1,9,68527
+gfw,423000,Mata Atlântica,2023,other,0,0,16225
+gfw,423009,Mata Atlântica,2023,other,0,9,64313
+gfw,423010,Mata Atlântica,2023,other,1,0,6751
+gfw,423019,Mata Atlântica,2023,other,1,9,43748
+gfw,423100,Mata Atlântica,2023,natural,0,0,49
+gfw,423109,Mata Atlântica,2023,natural,0,9,25420
+gfw,423110,Mata Atlântica,2023,natural,1,0,106
+gfw,423119,Mata Atlântica,2023,natural,1,9,100122
+gfw,423200,Mata Atlântica,2023,planted forest,0,0,8
+gfw,423209,Mata Atlântica,2023,planted forest,0,9,72735
+gfw,423210,Mata Atlântica,2023,planted forest,1,0,2
+gfw,423219,Mata Atlântica,2023,planted forest,1,9,63627
+gfw,510000,Pampa,2010,other,0,0,54
+gfw,510001,Pampa,2010,other,0,1,2
+gfw,510002,Pampa,2010,other,0,2,2
+gfw,510003,Pampa,2010,other,0,3,0
+gfw,510009,Pampa,2010,other,0,9,34
+gfw,510010,Pampa,2010,other,1,0,392
+gfw,510011,Pampa,2010,other,1,1,48
+gfw,510012,Pampa,2010,other,1,2,28
+gfw,510013,Pampa,2010,other,1,3,18
+gfw,510019,Pampa,2010,other,1,9,390
+gfw,510100,Pampa,2010,natural,0,0,6
+gfw,510101,Pampa,2010,natural,0,1,3
+gfw,510102,Pampa,2010,natural,0,2,3
+gfw,510103,Pampa,2010,natural,0,3,2
+gfw,510109,Pampa,2010,natural,0,9,75
+gfw,510110,Pampa,2010,natural,1,0,55
+gfw,510111,Pampa,2010,natural,1,1,51
+gfw,510112,Pampa,2010,natural,1,2,59
+gfw,510113,Pampa,2010,natural,1,3,63
+gfw,510119,Pampa,2010,natural,1,9,3395
+gfw,510202,Pampa,2010,planted forest,0,2,0
+gfw,510209,Pampa,2010,planted forest,0,9,7
+gfw,510210,Pampa,2010,planted forest,1,0,4
+gfw,510211,Pampa,2010,planted forest,1,1,4
+gfw,510212,Pampa,2010,planted forest,1,2,26
+gfw,510213,Pampa,2010,planted forest,1,3,41
+gfw,510219,Pampa,2010,planted forest,1,9,9651
+gfw,511000,Pampa,2011,other,0,0,364
+gfw,511001,Pampa,2011,other,0,1,2
+gfw,511002,Pampa,2011,other,0,2,8
+gfw,511003,Pampa,2011,other,0,3,12
+gfw,511009,Pampa,2011,other,0,9,147
+gfw,511010,Pampa,2011,other,1,0,552
+gfw,511011,Pampa,2011,other,1,1,38
+gfw,511012,Pampa,2011,other,1,2,31
+gfw,511013,Pampa,2011,other,1,3,12
+gfw,511019,Pampa,2011,other,1,9,342
+gfw,511100,Pampa,2011,natural,0,0,19
+gfw,511101,Pampa,2011,natural,0,1,14
+gfw,511102,Pampa,2011,natural,0,2,14
+gfw,511103,Pampa,2011,natural,0,3,16
+gfw,511109,Pampa,2011,natural,0,9,799
+gfw,511110,Pampa,2011,natural,1,0,90
+gfw,511111,Pampa,2011,natural,1,1,68
+gfw,511112,Pampa,2011,natural,1,2,107
+gfw,511113,Pampa,2011,natural,1,3,101
+gfw,511119,Pampa,2011,natural,1,9,3945
+gfw,511200,Pampa,2011,planted forest,0,0,1
+gfw,511201,Pampa,2011,planted forest,0,1,0
+gfw,511202,Pampa,2011,planted forest,0,2,8
+gfw,511203,Pampa,2011,planted forest,0,3,4
+gfw,511209,Pampa,2011,planted forest,0,9,881
+gfw,511210,Pampa,2011,planted forest,1,0,6
+gfw,511211,Pampa,2011,planted forest,1,1,7
+gfw,511212,Pampa,2011,planted forest,1,2,57
+gfw,511213,Pampa,2011,planted forest,1,3,31
+gfw,511219,Pampa,2011,planted forest,1,9,9114
+gfw,512000,Pampa,2012,other,0,0,1452
+gfw,512001,Pampa,2012,other,0,1,35
+gfw,512002,Pampa,2012,other,0,2,31
+gfw,512003,Pampa,2012,other,0,3,24
+gfw,512009,Pampa,2012,other,0,9,322
+gfw,512010,Pampa,2012,other,1,0,1796
+gfw,512011,Pampa,2012,other,1,1,101
+gfw,512012,Pampa,2012,other,1,2,87
+gfw,512013,Pampa,2012,other,1,3,69
+gfw,512019,Pampa,2012,other,1,9,927
+gfw,512100,Pampa,2012,natural,0,0,136
+gfw,512101,Pampa,2012,natural,0,1,107
+gfw,512102,Pampa,2012,natural,0,2,123
+gfw,512103,Pampa,2012,natural,0,3,136
+gfw,512109,Pampa,2012,natural,0,9,2611
+gfw,512110,Pampa,2012,natural,1,0,231
+gfw,512111,Pampa,2012,natural,1,1,190
+gfw,512112,Pampa,2012,natural,1,2,249
+gfw,512113,Pampa,2012,natural,1,3,263
+gfw,512119,Pampa,2012,natural,1,9,14436
+gfw,512200,Pampa,2012,planted forest,0,0,0
+gfw,512201,Pampa,2012,planted forest,0,1,1
+gfw,512202,Pampa,2012,planted forest,0,2,6
+gfw,512203,Pampa,2012,planted forest,0,3,23
+gfw,512209,Pampa,2012,planted forest,0,9,2042
+gfw,512210,Pampa,2012,planted forest,1,0,4
+gfw,512211,Pampa,2012,planted forest,1,1,11
+gfw,512212,Pampa,2012,planted forest,1,2,55
+gfw,512213,Pampa,2012,planted forest,1,3,150
+gfw,512219,Pampa,2012,planted forest,1,9,16722
+gfw,513000,Pampa,2013,other,0,0,2489
+gfw,513001,Pampa,2013,other,0,1,95
+gfw,513002,Pampa,2013,other,0,2,107
+gfw,513003,Pampa,2013,other,0,3,21
+gfw,513009,Pampa,2013,other,0,9,505
+gfw,513010,Pampa,2013,other,1,0,752
+gfw,513011,Pampa,2013,other,1,1,98
+gfw,513012,Pampa,2013,other,1,2,104
+gfw,513013,Pampa,2013,other,1,3,22
+gfw,513019,Pampa,2013,other,1,9,373
+gfw,513100,Pampa,2013,natural,0,0,346
+gfw,513101,Pampa,2013,natural,0,1,318
+gfw,513102,Pampa,2013,natural,0,2,362
+gfw,513103,Pampa,2013,natural,0,3,148
+gfw,513109,Pampa,2013,natural,0,9,6962
+gfw,513110,Pampa,2013,natural,1,0,164
+gfw,513111,Pampa,2013,natural,1,1,229
+gfw,513112,Pampa,2013,natural,1,2,412
+gfw,513113,Pampa,2013,natural,1,3,144
+gfw,513119,Pampa,2013,natural,1,9,8824
+gfw,513200,Pampa,2013,planted forest,0,0,2
+gfw,513201,Pampa,2013,planted forest,0,1,7
+gfw,513202,Pampa,2013,planted forest,0,2,186
+gfw,513203,Pampa,2013,planted forest,0,3,34
+gfw,513209,Pampa,2013,planted forest,0,9,8768
+gfw,513210,Pampa,2013,planted forest,1,0,1
+gfw,513211,Pampa,2013,planted forest,1,1,6
+gfw,513212,Pampa,2013,planted forest,1,2,172
+gfw,513213,Pampa,2013,planted forest,1,3,23
+gfw,513219,Pampa,2013,planted forest,1,9,9204
+gfw,514000,Pampa,2014,other,0,0,2090
+gfw,514001,Pampa,2014,other,0,1,121
+gfw,514002,Pampa,2014,other,0,2,40
+gfw,514003,Pampa,2014,other,0,3,18
+gfw,514009,Pampa,2014,other,0,9,527
+gfw,514010,Pampa,2014,other,1,0,892
+gfw,514011,Pampa,2014,other,1,1,214
+gfw,514012,Pampa,2014,other,1,2,66
+gfw,514013,Pampa,2014,other,1,3,30
+gfw,514019,Pampa,2014,other,1,9,522
+gfw,514100,Pampa,2014,natural,0,0,310
+gfw,514101,Pampa,2014,natural,0,1,420
+gfw,514102,Pampa,2014,natural,0,2,221
+gfw,514103,Pampa,2014,natural,0,3,133
+gfw,514109,Pampa,2014,natural,0,9,6028
+gfw,514110,Pampa,2014,natural,1,0,260
+gfw,514111,Pampa,2014,natural,1,1,384
+gfw,514112,Pampa,2014,natural,1,2,340
+gfw,514113,Pampa,2014,natural,1,3,171
+gfw,514119,Pampa,2014,natural,1,9,9578
+gfw,514200,Pampa,2014,planted forest,0,0,4
+gfw,514201,Pampa,2014,planted forest,0,1,82
+gfw,514202,Pampa,2014,planted forest,0,2,49
+gfw,514203,Pampa,2014,planted forest,0,3,57
+gfw,514209,Pampa,2014,planted forest,0,9,12323
+gfw,514210,Pampa,2014,planted forest,1,0,5
+gfw,514211,Pampa,2014,planted forest,1,1,87
+gfw,514212,Pampa,2014,planted forest,1,2,59
+gfw,514213,Pampa,2014,planted forest,1,3,46
+gfw,514219,Pampa,2014,planted forest,1,9,10252
+gfw,515000,Pampa,2015,other,0,0,482
+gfw,515001,Pampa,2015,other,0,1,22
+gfw,515002,Pampa,2015,other,0,2,15
+gfw,515003,Pampa,2015,other,0,3,6
+gfw,515009,Pampa,2015,other,0,9,193
+gfw,515010,Pampa,2015,other,1,0,233
+gfw,515011,Pampa,2015,other,1,1,43
+gfw,515012,Pampa,2015,other,1,2,44
+gfw,515013,Pampa,2015,other,1,3,11
+gfw,515019,Pampa,2015,other,1,9,150
+gfw,515100,Pampa,2015,natural,0,0,259
+gfw,515101,Pampa,2015,natural,0,1,201
+gfw,515102,Pampa,2015,natural,0,2,184
+gfw,515103,Pampa,2015,natural,0,3,82
+gfw,515109,Pampa,2015,natural,0,9,3503
+gfw,515110,Pampa,2015,natural,1,0,200
+gfw,515111,Pampa,2015,natural,1,1,205
+gfw,515112,Pampa,2015,natural,1,2,316
+gfw,515113,Pampa,2015,natural,1,3,115
+gfw,515119,Pampa,2015,natural,1,9,4489
+gfw,515200,Pampa,2015,planted forest,0,0,4
+gfw,515201,Pampa,2015,planted forest,0,1,13
+gfw,515202,Pampa,2015,planted forest,0,2,23
+gfw,515203,Pampa,2015,planted forest,0,3,86
+gfw,515209,Pampa,2015,planted forest,0,9,15852
+gfw,515210,Pampa,2015,planted forest,1,0,5
+gfw,515211,Pampa,2015,planted forest,1,1,9
+gfw,515212,Pampa,2015,planted forest,1,2,19
+gfw,515213,Pampa,2015,planted forest,1,3,42
+gfw,515219,Pampa,2015,planted forest,1,9,9052
+gfw,516000,Pampa,2016,other,0,0,559
+gfw,516001,Pampa,2016,other,0,1,49
+gfw,516002,Pampa,2016,other,0,2,28
+gfw,516003,Pampa,2016,other,0,3,37
+gfw,516009,Pampa,2016,other,0,9,370
+gfw,516010,Pampa,2016,other,1,0,331
+gfw,516011,Pampa,2016,other,1,1,112
+gfw,516012,Pampa,2016,other,1,2,80
+gfw,516013,Pampa,2016,other,1,3,67
+gfw,516019,Pampa,2016,other,1,9,450
+gfw,516100,Pampa,2016,natural,0,0,180
+gfw,516101,Pampa,2016,natural,0,1,176
+gfw,516102,Pampa,2016,natural,0,2,107
+gfw,516103,Pampa,2016,natural,0,3,107
+gfw,516109,Pampa,2016,natural,0,9,5469
+gfw,516110,Pampa,2016,natural,1,0,196
+gfw,516111,Pampa,2016,natural,1,1,218
+gfw,516112,Pampa,2016,natural,1,2,217
+gfw,516113,Pampa,2016,natural,1,3,213
+gfw,516119,Pampa,2016,natural,1,9,7534
+gfw,516200,Pampa,2016,planted forest,0,0,6
+gfw,516201,Pampa,2016,planted forest,0,1,10
+gfw,516202,Pampa,2016,planted forest,0,2,45
+gfw,516203,Pampa,2016,planted forest,0,3,152
+gfw,516209,Pampa,2016,planted forest,0,9,26073
+gfw,516210,Pampa,2016,planted forest,1,0,4
+gfw,516211,Pampa,2016,planted forest,1,1,14
+gfw,516212,Pampa,2016,planted forest,1,2,63
+gfw,516213,Pampa,2016,planted forest,1,3,138
+gfw,516219,Pampa,2016,planted forest,1,9,14116
+gfw,517000,Pampa,2017,other,0,0,759
+gfw,517001,Pampa,2017,other,0,1,116
+gfw,517002,Pampa,2017,other,0,2,112
+gfw,517003,Pampa,2017,other,0,3,9
+gfw,517009,Pampa,2017,other,0,9,582
+gfw,517010,Pampa,2017,other,1,0,333
+gfw,517011,Pampa,2017,other,1,1,100
+gfw,517012,Pampa,2017,other,1,2,134
+gfw,517013,Pampa,2017,other,1,3,5
+gfw,517019,Pampa,2017,other,1,9,536
+gfw,517100,Pampa,2017,natural,0,0,212
+gfw,517101,Pampa,2017,natural,0,1,238
+gfw,517102,Pampa,2017,natural,0,2,264
+gfw,517103,Pampa,2017,natural,0,3,18
+gfw,517109,Pampa,2017,natural,0,9,6825
+gfw,517110,Pampa,2017,natural,1,0,160
+gfw,517111,Pampa,2017,natural,1,1,212
+gfw,517112,Pampa,2017,natural,1,2,510
+gfw,517113,Pampa,2017,natural,1,3,32
+gfw,517119,Pampa,2017,natural,1,9,11457
+gfw,517200,Pampa,2017,planted forest,0,0,6
+gfw,517201,Pampa,2017,planted forest,0,1,10
+gfw,517202,Pampa,2017,planted forest,0,2,124
+gfw,517203,Pampa,2017,planted forest,0,3,12
+gfw,517209,Pampa,2017,planted forest,0,9,24211
+gfw,517210,Pampa,2017,planted forest,1,0,3
+gfw,517211,Pampa,2017,planted forest,1,1,16
+gfw,517212,Pampa,2017,planted forest,1,2,109
+gfw,517213,Pampa,2017,planted forest,1,3,8
+gfw,517219,Pampa,2017,planted forest,1,9,14031
+gfw,518000,Pampa,2018,other,0,0,158
+gfw,518001,Pampa,2018,other,0,1,33
+gfw,518002,Pampa,2018,other,0,2,5
+gfw,518003,Pampa,2018,other,0,3,2
+gfw,518009,Pampa,2018,other,0,9,332
+gfw,518010,Pampa,2018,other,1,0,91
+gfw,518011,Pampa,2018,other,1,1,60
+gfw,518012,Pampa,2018,other,1,2,6
+gfw,518013,Pampa,2018,other,1,3,1
+gfw,518019,Pampa,2018,other,1,9,340
+gfw,518100,Pampa,2018,natural,0,0,47
+gfw,518101,Pampa,2018,natural,0,1,112
+gfw,518102,Pampa,2018,natural,0,2,21
+gfw,518103,Pampa,2018,natural,0,3,5
+gfw,518109,Pampa,2018,natural,0,9,5555
+gfw,518110,Pampa,2018,natural,1,0,47
+gfw,518111,Pampa,2018,natural,1,1,162
+gfw,518112,Pampa,2018,natural,1,2,64
+gfw,518113,Pampa,2018,natural,1,3,7
+gfw,518119,Pampa,2018,natural,1,9,8559
+gfw,518200,Pampa,2018,planted forest,0,0,1
+gfw,518201,Pampa,2018,planted forest,0,1,11
+gfw,518202,Pampa,2018,planted forest,0,2,2
+gfw,518203,Pampa,2018,planted forest,0,3,7
+gfw,518209,Pampa,2018,planted forest,0,9,22349
+gfw,518210,Pampa,2018,planted forest,1,0,1
+gfw,518211,Pampa,2018,planted forest,1,1,9
+gfw,518212,Pampa,2018,planted forest,1,2,3
+gfw,518213,Pampa,2018,planted forest,1,3,2
+gfw,518219,Pampa,2018,planted forest,1,9,11608
+gfw,519000,Pampa,2019,other,0,0,105
+gfw,519001,Pampa,2019,other,0,1,12
+gfw,519002,Pampa,2019,other,0,2,6
+gfw,519003,Pampa,2019,other,0,3,3
+gfw,519009,Pampa,2019,other,0,9,355
+gfw,519010,Pampa,2019,other,1,0,42
+gfw,519011,Pampa,2019,other,1,1,20
+gfw,519012,Pampa,2019,other,1,2,3
+gfw,519013,Pampa,2019,other,1,3,2
+gfw,519019,Pampa,2019,other,1,9,328
+gfw,519100,Pampa,2019,natural,0,0,41
+gfw,519101,Pampa,2019,natural,0,1,27
+gfw,519102,Pampa,2019,natural,0,2,6
+gfw,519103,Pampa,2019,natural,0,3,2
+gfw,519109,Pampa,2019,natural,0,9,5421
+gfw,519110,Pampa,2019,natural,1,0,19
+gfw,519111,Pampa,2019,natural,1,1,23
+gfw,519112,Pampa,2019,natural,1,2,8
+gfw,519113,Pampa,2019,natural,1,3,1
+gfw,519119,Pampa,2019,natural,1,9,7852
+gfw,519200,Pampa,2019,planted forest,0,0,2
+gfw,519201,Pampa,2019,planted forest,0,1,1
+gfw,519202,Pampa,2019,planted forest,0,2,3
+gfw,519203,Pampa,2019,planted forest,0,3,1
+gfw,519209,Pampa,2019,planted forest,0,9,19161
+gfw,519210,Pampa,2019,planted forest,1,0,1
+gfw,519211,Pampa,2019,planted forest,1,1,1
+gfw,519212,Pampa,2019,planted forest,1,2,3
+gfw,519213,Pampa,2019,planted forest,1,3,0
+gfw,519219,Pampa,2019,planted forest,1,9,12487
+gfw,520000,Pampa,2020,other,0,0,119
+gfw,520001,Pampa,2020,other,0,1,6
+gfw,520002,Pampa,2020,other,0,2,8
+gfw,520003,Pampa,2020,other,0,3,3
+gfw,520009,Pampa,2020,other,0,9,372
+gfw,520010,Pampa,2020,other,1,0,42
+gfw,520011,Pampa,2020,other,1,1,3
+gfw,520012,Pampa,2020,other,1,2,2
+gfw,520013,Pampa,2020,other,1,3,3
+gfw,520019,Pampa,2020,other,1,9,403
+gfw,520100,Pampa,2020,natural,0,0,9
+gfw,520101,Pampa,2020,natural,0,1,12
+gfw,520102,Pampa,2020,natural,0,2,9
+gfw,520103,Pampa,2020,natural,0,3,6
+gfw,520109,Pampa,2020,natural,0,9,4766
+gfw,520110,Pampa,2020,natural,1,0,8
+gfw,520111,Pampa,2020,natural,1,1,7
+gfw,520112,Pampa,2020,natural,1,2,3
+gfw,520113,Pampa,2020,natural,1,3,4
+gfw,520119,Pampa,2020,natural,1,9,8365
+gfw,520200,Pampa,2020,planted forest,0,0,1
+gfw,520201,Pampa,2020,planted forest,0,1,1
+gfw,520202,Pampa,2020,planted forest,0,2,1
+gfw,520203,Pampa,2020,planted forest,0,3,0
+gfw,520209,Pampa,2020,planted forest,0,9,17624
+gfw,520210,Pampa,2020,planted forest,1,0,0
+gfw,520211,Pampa,2020,planted forest,1,1,0
+gfw,520212,Pampa,2020,planted forest,1,2,1
+gfw,520213,Pampa,2020,planted forest,1,3,0
+gfw,520219,Pampa,2020,planted forest,1,9,12679
+gfw,521000,Pampa,2021,other,0,0,172
+gfw,521001,Pampa,2021,other,0,1,10
+gfw,521002,Pampa,2021,other,0,2,12
+gfw,521009,Pampa,2021,other,0,9,802
+gfw,521010,Pampa,2021,other,1,0,66
+gfw,521011,Pampa,2021,other,1,1,6
+gfw,521012,Pampa,2021,other,1,2,7
+gfw,521019,Pampa,2021,other,1,9,919
+gfw,521100,Pampa,2021,natural,0,0,13
+gfw,521101,Pampa,2021,natural,0,1,9
+gfw,521102,Pampa,2021,natural,0,2,10
+gfw,521109,Pampa,2021,natural,0,9,5632
+gfw,521110,Pampa,2021,natural,1,0,9
+gfw,521111,Pampa,2021,natural,1,1,5
+gfw,521112,Pampa,2021,natural,1,2,13
+gfw,521119,Pampa,2021,natural,1,9,11447
+gfw,521200,Pampa,2021,planted forest,0,0,0
+gfw,521201,Pampa,2021,planted forest,0,1,1
+gfw,521202,Pampa,2021,planted forest,0,2,1
+gfw,521209,Pampa,2021,planted forest,0,9,19002
+gfw,521210,Pampa,2021,planted forest,1,0,0
+gfw,521211,Pampa,2021,planted forest,1,1,0
+gfw,521212,Pampa,2021,planted forest,1,2,0
+gfw,521219,Pampa,2021,planted forest,1,9,13993
+gfw,522000,Pampa,2022,other,0,0,132
+gfw,522001,Pampa,2022,other,0,1,4
+gfw,522009,Pampa,2022,other,0,9,566
+gfw,522010,Pampa,2022,other,1,0,47
+gfw,522011,Pampa,2022,other,1,1,3
+gfw,522019,Pampa,2022,other,1,9,732
+gfw,522100,Pampa,2022,natural,0,0,8
+gfw,522101,Pampa,2022,natural,0,1,7
+gfw,522109,Pampa,2022,natural,0,9,4643
+gfw,522110,Pampa,2022,natural,1,0,5
+gfw,522111,Pampa,2022,natural,1,1,7
+gfw,522119,Pampa,2022,natural,1,9,9970
+gfw,522200,Pampa,2022,planted forest,0,0,1
+gfw,522201,Pampa,2022,planted forest,0,1,0
+gfw,522209,Pampa,2022,planted forest,0,9,17522
+gfw,522210,Pampa,2022,planted forest,1,0,0
+gfw,522211,Pampa,2022,planted forest,1,1,0
+gfw,522219,Pampa,2022,planted forest,1,9,12778
+gfw,523000,Pampa,2023,other,0,0,205
+gfw,523009,Pampa,2023,other,0,9,718
+gfw,523010,Pampa,2023,other,1,0,66
+gfw,523019,Pampa,2023,other,1,9,824
+gfw,523100,Pampa,2023,natural,0,0,10
+gfw,523109,Pampa,2023,natural,0,9,5568
+gfw,523110,Pampa,2023,natural,1,0,5
+gfw,523119,Pampa,2023,natural,1,9,10321
+gfw,523200,Pampa,2023,planted forest,0,0,1
+gfw,523209,Pampa,2023,planted forest,0,9,15657
+gfw,523210,Pampa,2023,planted forest,1,0,0
+gfw,523219,Pampa,2023,planted forest,1,9,10942
+gfw,610001,Pantanal,2010,other,0,1,1
+gfw,610002,Pantanal,2010,other,0,2,1
+gfw,610003,Pantanal,2010,other,0,3,1
+gfw,610009,Pantanal,2010,other,0,9,1236
+gfw,610010,Pantanal,2010,other,1,0,12
+gfw,610011,Pantanal,2010,other,1,1,10
+gfw,610012,Pantanal,2010,other,1,2,7
+gfw,610013,Pantanal,2010,other,1,3,19
+gfw,610019,Pantanal,2010,other,1,9,8019
+gfw,610102,Pantanal,2010,natural,0,2,0
+gfw,610109,Pantanal,2010,natural,0,9,1965
+gfw,610111,Pantanal,2010,natural,1,1,8
+gfw,610112,Pantanal,2010,natural,1,2,72
+gfw,610113,Pantanal,2010,natural,1,3,49
+gfw,610119,Pantanal,2010,natural,1,9,20575
+gfw,610219,Pantanal,2010,planted forest,1,9,0
+gfw,611000,Pantanal,2011,other,0,0,4
+gfw,611001,Pantanal,2011,other,0,1,1
+gfw,611002,Pantanal,2011,other,0,2,1
+gfw,611003,Pantanal,2011,other,0,3,0
+gfw,611009,Pantanal,2011,other,0,9,1370
+gfw,611010,Pantanal,2011,other,1,0,8
+gfw,611011,Pantanal,2011,other,1,1,26
+gfw,611012,Pantanal,2011,other,1,2,37
+gfw,611013,Pantanal,2011,other,1,3,0
+gfw,611019,Pantanal,2011,other,1,9,7262
+gfw,611102,Pantanal,2011,natural,0,2,0
+gfw,611109,Pantanal,2011,natural,0,9,3625
+gfw,611111,Pantanal,2011,natural,1,1,19
+gfw,611112,Pantanal,2011,natural,1,2,40
+gfw,611113,Pantanal,2011,natural,1,3,1
+gfw,611119,Pantanal,2011,natural,1,9,20154
+gfw,611219,Pantanal,2011,planted forest,1,9,0
+gfw,612000,Pantanal,2012,other,0,0,1
+gfw,612001,Pantanal,2012,other,0,1,0
+gfw,612002,Pantanal,2012,other,0,2,2
+gfw,612003,Pantanal,2012,other,0,3,2
+gfw,612009,Pantanal,2012,other,0,9,1298
+gfw,612010,Pantanal,2012,other,1,0,4
+gfw,612011,Pantanal,2012,other,1,1,1
+gfw,612012,Pantanal,2012,other,1,2,3
+gfw,612013,Pantanal,2012,other,1,3,39
+gfw,612019,Pantanal,2012,other,1,9,6093
+gfw,612103,Pantanal,2012,natural,0,3,1
+gfw,612109,Pantanal,2012,natural,0,9,2789
+gfw,612111,Pantanal,2012,natural,1,1,28
+gfw,612112,Pantanal,2012,natural,1,2,30
+gfw,612113,Pantanal,2012,natural,1,3,123
+gfw,612119,Pantanal,2012,natural,1,9,37585
+gfw,613000,Pantanal,2013,other,0,0,7
+gfw,613001,Pantanal,2013,other,0,1,2
+gfw,613002,Pantanal,2013,other,0,2,19
+gfw,613003,Pantanal,2013,other,0,3,2
+gfw,613009,Pantanal,2013,other,0,9,1569
+gfw,613011,Pantanal,2013,other,1,1,1
+gfw,613012,Pantanal,2013,other,1,2,55
+gfw,613013,Pantanal,2013,other,1,3,2
+gfw,613019,Pantanal,2013,other,1,9,3081
+gfw,613101,Pantanal,2013,natural,0,1,0
+gfw,613102,Pantanal,2013,natural,0,2,1
+gfw,613103,Pantanal,2013,natural,0,3,0
+gfw,613109,Pantanal,2013,natural,0,9,3094
+gfw,613111,Pantanal,2013,natural,1,1,2
+gfw,613112,Pantanal,2013,natural,1,2,125
+gfw,613113,Pantanal,2013,natural,1,3,15
+gfw,613119,Pantanal,2013,natural,1,9,15975
+gfw,613219,Pantanal,2013,planted forest,1,9,0
+gfw,614000,Pantanal,2014,other,0,0,4
+gfw,614001,Pantanal,2014,other,0,1,33
+gfw,614002,Pantanal,2014,other,0,2,4
+gfw,614003,Pantanal,2014,other,0,3,1
+gfw,614009,Pantanal,2014,other,0,9,2145
+gfw,614010,Pantanal,2014,other,1,0,0
+gfw,614011,Pantanal,2014,other,1,1,20
+gfw,614012,Pantanal,2014,other,1,2,6
+gfw,614013,Pantanal,2014,other,1,3,1
+gfw,614019,Pantanal,2014,other,1,9,3381
+gfw,614101,Pantanal,2014,natural,0,1,3
+gfw,614102,Pantanal,2014,natural,0,2,0
+gfw,614103,Pantanal,2014,natural,0,3,0
+gfw,614109,Pantanal,2014,natural,0,9,2447
+gfw,614110,Pantanal,2014,natural,1,0,2
+gfw,614111,Pantanal,2014,natural,1,1,32
+gfw,614112,Pantanal,2014,natural,1,2,3
+gfw,614113,Pantanal,2014,natural,1,3,1
+gfw,614119,Pantanal,2014,natural,1,9,15147
+gfw,615000,Pantanal,2015,other,0,0,6
+gfw,615001,Pantanal,2015,other,0,1,19
+gfw,615002,Pantanal,2015,other,0,2,6
+gfw,615003,Pantanal,2015,other,0,3,1
+gfw,615009,Pantanal,2015,other,0,9,2777
+gfw,615010,Pantanal,2015,other,1,0,4
+gfw,615011,Pantanal,2015,other,1,1,4
+gfw,615012,Pantanal,2015,other,1,2,2
+gfw,615019,Pantanal,2015,other,1,9,3806
+gfw,615100,Pantanal,2015,natural,0,0,6
+gfw,615102,Pantanal,2015,natural,0,2,1
+gfw,615109,Pantanal,2015,natural,0,9,2882
+gfw,615110,Pantanal,2015,natural,1,0,9
+gfw,615111,Pantanal,2015,natural,1,1,4
+gfw,615112,Pantanal,2015,natural,1,2,1
+gfw,615113,Pantanal,2015,natural,1,3,0
+gfw,615119,Pantanal,2015,natural,1,9,14264
+gfw,615209,Pantanal,2015,planted forest,0,9,1
+gfw,615219,Pantanal,2015,planted forest,1,9,0
+gfw,616000,Pantanal,2016,other,0,0,0
+gfw,616001,Pantanal,2016,other,0,1,0
+gfw,616009,Pantanal,2016,other,0,9,4773
+gfw,616010,Pantanal,2016,other,1,0,1
+gfw,616011,Pantanal,2016,other,1,1,0
+gfw,616012,Pantanal,2016,other,1,2,0
+gfw,616019,Pantanal,2016,other,1,9,5542
+gfw,616109,Pantanal,2016,natural,0,9,7620
+gfw,616111,Pantanal,2016,natural,1,1,0
+gfw,616112,Pantanal,2016,natural,1,2,3
+gfw,616113,Pantanal,2016,natural,1,3,1
+gfw,616119,Pantanal,2016,natural,1,9,21064
+gfw,616209,Pantanal,2016,planted forest,0,9,5
+gfw,616219,Pantanal,2016,planted forest,1,9,1
+gfw,617009,Pantanal,2017,other,0,9,4055
+gfw,617019,Pantanal,2017,other,1,9,4475
+gfw,617109,Pantanal,2017,natural,0,9,6835
+gfw,617110,Pantanal,2017,natural,1,0,0
+gfw,617111,Pantanal,2017,natural,1,1,0
+gfw,617119,Pantanal,2017,natural,1,9,55223
+gfw,617209,Pantanal,2017,planted forest,0,9,20
+gfw,617219,Pantanal,2017,planted forest,1,9,1
+gfw,618000,Pantanal,2018,other,0,0,19
+gfw,618002,Pantanal,2018,other,0,2,3
+gfw,618009,Pantanal,2018,other,0,9,3035
+gfw,618019,Pantanal,2018,other,1,9,3025
+gfw,618109,Pantanal,2018,natural,0,9,4411
+gfw,618119,Pantanal,2018,natural,1,9,15569
+gfw,618201,Pantanal,2018,planted forest,0,1,1
+gfw,618202,Pantanal,2018,planted forest,0,2,5
+gfw,618209,Pantanal,2018,planted forest,0,9,20
+gfw,618219,Pantanal,2018,planted forest,1,9,0
+gfw,619009,Pantanal,2019,other,0,9,3411
+gfw,619019,Pantanal,2019,other,1,9,3876
+gfw,619109,Pantanal,2019,natural,0,9,8528
+gfw,619119,Pantanal,2019,natural,1,9,33299
+gfw,619209,Pantanal,2019,planted forest,0,9,2
+gfw,619219,Pantanal,2019,planted forest,1,9,1
+gfw,620000,Pantanal,2020,other,0,0,0
+gfw,620009,Pantanal,2020,other,0,9,4987
+gfw,620019,Pantanal,2020,other,1,9,5352
+gfw,620103,Pantanal,2020,natural,0,3,0
+gfw,620109,Pantanal,2020,natural,0,9,22363
+gfw,620119,Pantanal,2020,natural,1,9,306841
+gfw,620209,Pantanal,2020,planted forest,0,9,35
+gfw,620219,Pantanal,2020,planted forest,1,9,10
+gfw,621009,Pantanal,2021,other,0,9,6164
+gfw,621019,Pantanal,2021,other,1,9,4548
+gfw,621109,Pantanal,2021,natural,0,9,27172
+gfw,621119,Pantanal,2021,natural,1,9,178327
+gfw,621209,Pantanal,2021,planted forest,0,9,42
+gfw,621219,Pantanal,2021,planted forest,1,9,3
+gfw,622009,Pantanal,2022,other,0,9,5950
+gfw,622019,Pantanal,2022,other,1,9,4339
+gfw,622109,Pantanal,2022,natural,0,9,15923
+gfw,622119,Pantanal,2022,natural,1,9,46205
+gfw,622209,Pantanal,2022,planted forest,0,9,10
+gfw,622219,Pantanal,2022,planted forest,1,9,1
+gfw,623000,Pantanal,2023,other,0,0,2
+gfw,623009,Pantanal,2023,other,0,9,4450
+gfw,623010,Pantanal,2023,other,1,0,1
+gfw,623019,Pantanal,2023,other,1,9,2892
+gfw,623109,Pantanal,2023,natural,0,9,18523
+gfw,623110,Pantanal,2023,natural,1,0,0
+gfw,623119,Pantanal,2023,natural,1,9,121706
+gfw,623209,Pantanal,2023,planted forest,0,9,0
+gfw,623219,Pantanal,2023,planted forest,1,9,4
+mapbiomas,110110,Amazônia,2010,natural,1,0,10574
+mapbiomas,110111,Amazônia,2010,natural,1,1,2232
+mapbiomas,110112,Amazônia,2010,natural,1,2,2860
+mapbiomas,110113,Amazônia,2010,natural,1,3,4381
+mapbiomas,110119,Amazônia,2010,natural,1,9,753865
+mapbiomas,111110,Amazônia,2011,natural,1,0,7271
+mapbiomas,111111,Amazônia,2011,natural,1,1,4928
+mapbiomas,111112,Amazônia,2011,natural,1,2,5893
+mapbiomas,111113,Amazônia,2011,natural,1,3,4375
+mapbiomas,111119,Amazônia,2011,natural,1,9,793160
+mapbiomas,112110,Amazônia,2012,natural,1,0,13490
+mapbiomas,112111,Amazônia,2012,natural,1,1,5939
+mapbiomas,112112,Amazônia,2012,natural,1,2,4894
+mapbiomas,112113,Amazônia,2012,natural,1,3,4390
+mapbiomas,112119,Amazônia,2012,natural,1,9,716838
+mapbiomas,113110,Amazônia,2013,natural,1,0,28475
+mapbiomas,113111,Amazônia,2013,natural,1,1,4711
+mapbiomas,113112,Amazônia,2013,natural,1,2,5676
+mapbiomas,113113,Amazônia,2013,natural,1,3,5523
+mapbiomas,113119,Amazônia,2013,natural,1,9,845869
+mapbiomas,114110,Amazônia,2014,natural,1,0,30977
+mapbiomas,114111,Amazônia,2014,natural,1,1,4589
+mapbiomas,114112,Amazônia,2014,natural,1,2,6084
+mapbiomas,114113,Amazônia,2014,natural,1,3,3938
+mapbiomas,114119,Amazônia,2014,natural,1,9,781373
+mapbiomas,115110,Amazônia,2015,natural,1,0,40013
+mapbiomas,115111,Amazônia,2015,natural,1,1,10233
+mapbiomas,115112,Amazônia,2015,natural,1,2,7757
+mapbiomas,115113,Amazônia,2015,natural,1,3,5281
+mapbiomas,115119,Amazônia,2015,natural,1,9,935985
+mapbiomas,116110,Amazônia,2016,natural,1,0,30986
+mapbiomas,116111,Amazônia,2016,natural,1,1,7150
+mapbiomas,116112,Amazônia,2016,natural,1,2,4525
+mapbiomas,116113,Amazônia,2016,natural,1,3,4708
+mapbiomas,116119,Amazônia,2016,natural,1,9,1066858
+mapbiomas,117110,Amazônia,2017,natural,1,0,26432
+mapbiomas,117111,Amazônia,2017,natural,1,1,6274
+mapbiomas,117112,Amazônia,2017,natural,1,2,6095
+mapbiomas,117113,Amazônia,2017,natural,1,3,2343
+mapbiomas,117119,Amazônia,2017,natural,1,9,928629
+mapbiomas,118110,Amazônia,2018,natural,1,0,17980
+mapbiomas,118111,Amazônia,2018,natural,1,1,7083
+mapbiomas,118112,Amazônia,2018,natural,1,2,3347
+mapbiomas,118113,Amazônia,2018,natural,1,3,706
+mapbiomas,118119,Amazônia,2018,natural,1,9,998217
+mapbiomas,119110,Amazônia,2019,natural,1,0,21088
+mapbiomas,119111,Amazônia,2019,natural,1,1,5334
+mapbiomas,119112,Amazônia,2019,natural,1,2,1917
+mapbiomas,119113,Amazônia,2019,natural,1,3,3003
+mapbiomas,119119,Amazônia,2019,natural,1,9,1389346
+mapbiomas,120110,Amazônia,2020,natural,1,0,10676
+mapbiomas,120111,Amazônia,2020,natural,1,1,2505
+mapbiomas,120112,Amazônia,2020,natural,1,2,1085
+mapbiomas,120113,Amazônia,2020,natural,1,3,1935
+mapbiomas,120119,Amazônia,2020,natural,1,9,1255676
+mapbiomas,121110,Amazônia,2021,natural,1,0,7858
+mapbiomas,121111,Amazônia,2021,natural,1,1,939
+mapbiomas,121112,Amazônia,2021,natural,1,2,1785
+mapbiomas,121119,Amazônia,2021,natural,1,9,1718257
+mapbiomas,122110,Amazônia,2022,natural,1,0,5678
+mapbiomas,122111,Amazônia,2022,natural,1,1,1442
+mapbiomas,122119,Amazônia,2022,natural,1,9,1873526
+mapbiomas,123110,Amazônia,2023,natural,1,0,4558
+mapbiomas,123119,Amazônia,2023,natural,1,9,1060344
+mapbiomas,210110,Caatinga,2010,natural,1,0,8829
+mapbiomas,210111,Caatinga,2010,natural,1,1,1155
+mapbiomas,210112,Caatinga,2010,natural,1,2,961
+mapbiomas,210113,Caatinga,2010,natural,1,3,1614
+mapbiomas,210119,Caatinga,2010,natural,1,9,302087
+mapbiomas,211110,Caatinga,2011,natural,1,0,11037
+mapbiomas,211111,Caatinga,2011,natural,1,1,833
+mapbiomas,211112,Caatinga,2011,natural,1,2,1133
+mapbiomas,211113,Caatinga,2011,natural,1,3,1399
+mapbiomas,211119,Caatinga,2011,natural,1,9,294442
+mapbiomas,212110,Caatinga,2012,natural,1,0,11297
+mapbiomas,212111,Caatinga,2012,natural,1,1,1475
+mapbiomas,212112,Caatinga,2012,natural,1,2,1141
+mapbiomas,212113,Caatinga,2012,natural,1,3,1563
+mapbiomas,212119,Caatinga,2012,natural,1,9,267666
+mapbiomas,213110,Caatinga,2013,natural,1,0,18089
+mapbiomas,213111,Caatinga,2013,natural,1,1,914
+mapbiomas,213112,Caatinga,2013,natural,1,2,2092
+mapbiomas,213113,Caatinga,2013,natural,1,3,969
+mapbiomas,213119,Caatinga,2013,natural,1,9,273017
+mapbiomas,214110,Caatinga,2014,natural,1,0,12804
+mapbiomas,214111,Caatinga,2014,natural,1,1,2001
+mapbiomas,214112,Caatinga,2014,natural,1,2,1399
+mapbiomas,214113,Caatinga,2014,natural,1,3,1221
+mapbiomas,214119,Caatinga,2014,natural,1,9,304455
+mapbiomas,215110,Caatinga,2015,natural,1,0,22333
+mapbiomas,215111,Caatinga,2015,natural,1,1,1368
+mapbiomas,215112,Caatinga,2015,natural,1,2,1341
+mapbiomas,215113,Caatinga,2015,natural,1,3,814
+mapbiomas,215119,Caatinga,2015,natural,1,9,263531
+mapbiomas,216110,Caatinga,2016,natural,1,0,12078
+mapbiomas,216111,Caatinga,2016,natural,1,1,1159
+mapbiomas,216112,Caatinga,2016,natural,1,2,932
+mapbiomas,216113,Caatinga,2016,natural,1,3,860
+mapbiomas,216119,Caatinga,2016,natural,1,9,284468
+mapbiomas,217110,Caatinga,2017,natural,1,0,18581
+mapbiomas,217111,Caatinga,2017,natural,1,1,504
+mapbiomas,217112,Caatinga,2017,natural,1,2,626
+mapbiomas,217113,Caatinga,2017,natural,1,3,377
+mapbiomas,217119,Caatinga,2017,natural,1,9,231137
+mapbiomas,218110,Caatinga,2018,natural,1,0,7360
+mapbiomas,218111,Caatinga,2018,natural,1,1,662
+mapbiomas,218112,Caatinga,2018,natural,1,2,500
+mapbiomas,218113,Caatinga,2018,natural,1,3,225
+mapbiomas,218119,Caatinga,2018,natural,1,9,309018
+mapbiomas,219110,Caatinga,2019,natural,1,0,11414
+mapbiomas,219111,Caatinga,2019,natural,1,1,476
+mapbiomas,219112,Caatinga,2019,natural,1,2,236
+mapbiomas,219113,Caatinga,2019,natural,1,3,75
+mapbiomas,219119,Caatinga,2019,natural,1,9,345402
+mapbiomas,220110,Caatinga,2020,natural,1,0,7954
+mapbiomas,220111,Caatinga,2020,natural,1,1,1761
+mapbiomas,220112,Caatinga,2020,natural,1,2,350
+mapbiomas,220113,Caatinga,2020,natural,1,3,570
+mapbiomas,220119,Caatinga,2020,natural,1,9,363955
+mapbiomas,221110,Caatinga,2021,natural,1,0,3162
+mapbiomas,221111,Caatinga,2021,natural,1,1,386
+mapbiomas,221112,Caatinga,2021,natural,1,2,332
+mapbiomas,221119,Caatinga,2021,natural,1,9,490822
+mapbiomas,222110,Caatinga,2022,natural,1,0,1378
+mapbiomas,222111,Caatinga,2022,natural,1,1,442
+mapbiomas,222119,Caatinga,2022,natural,1,9,525385
+mapbiomas,223110,Caatinga,2023,natural,1,0,3009
+mapbiomas,223119,Caatinga,2023,natural,1,9,100208
+mapbiomas,310110,Cerrado,2010,natural,1,0,150295
+mapbiomas,310111,Cerrado,2010,natural,1,1,0
+mapbiomas,310112,Cerrado,2010,natural,1,2,27519
+mapbiomas,310113,Cerrado,2010,natural,1,3,16433
+mapbiomas,310119,Cerrado,2010,natural,1,9,559839
+mapbiomas,311110,Cerrado,2011,natural,1,0,90394
+mapbiomas,311111,Cerrado,2011,natural,1,1,0
+mapbiomas,311112,Cerrado,2011,natural,1,2,44950
+mapbiomas,311113,Cerrado,2011,natural,1,3,16476
+mapbiomas,311119,Cerrado,2011,natural,1,9,578195
+mapbiomas,312110,Cerrado,2012,natural,1,0,271907
+mapbiomas,312111,Cerrado,2012,natural,1,1,1
+mapbiomas,312112,Cerrado,2012,natural,1,2,41167
+mapbiomas,312113,Cerrado,2012,natural,1,3,36715
+mapbiomas,312119,Cerrado,2012,natural,1,9,674265
+mapbiomas,313110,Cerrado,2013,natural,1,0,170346
+mapbiomas,313111,Cerrado,2013,natural,1,1,0
+mapbiomas,313112,Cerrado,2013,natural,1,2,63829
+mapbiomas,313113,Cerrado,2013,natural,1,3,20989
+mapbiomas,313119,Cerrado,2013,natural,1,9,838099
+mapbiomas,314110,Cerrado,2014,natural,1,0,131711
+mapbiomas,314111,Cerrado,2014,natural,1,1,1
+mapbiomas,314112,Cerrado,2014,natural,1,2,31922
+mapbiomas,314113,Cerrado,2014,natural,1,3,22966
+mapbiomas,314119,Cerrado,2014,natural,1,9,709222
+mapbiomas,315110,Cerrado,2015,natural,1,0,141161
+mapbiomas,315111,Cerrado,2015,natural,1,1,0
+mapbiomas,315112,Cerrado,2015,natural,1,2,34574
+mapbiomas,315113,Cerrado,2015,natural,1,3,16482
+mapbiomas,315119,Cerrado,2015,natural,1,9,665261
+mapbiomas,316110,Cerrado,2016,natural,1,0,68100
+mapbiomas,316111,Cerrado,2016,natural,1,1,0
+mapbiomas,316112,Cerrado,2016,natural,1,2,25619
+mapbiomas,316113,Cerrado,2016,natural,1,3,13662
+mapbiomas,316119,Cerrado,2016,natural,1,9,599497
+mapbiomas,317110,Cerrado,2017,natural,1,0,67194
+mapbiomas,317111,Cerrado,2017,natural,1,1,0
+mapbiomas,317112,Cerrado,2017,natural,1,2,23959
+mapbiomas,317113,Cerrado,2017,natural,1,3,7167
+mapbiomas,317119,Cerrado,2017,natural,1,9,577284
+mapbiomas,318110,Cerrado,2018,natural,1,0,57711
+mapbiomas,318111,Cerrado,2018,natural,1,1,1
+mapbiomas,318112,Cerrado,2018,natural,1,2,19413
+mapbiomas,318113,Cerrado,2018,natural,1,3,493
+mapbiomas,318119,Cerrado,2018,natural,1,9,573716
+mapbiomas,319110,Cerrado,2019,natural,1,0,64777
+mapbiomas,319111,Cerrado,2019,natural,1,1,7043
+mapbiomas,319112,Cerrado,2019,natural,1,2,1073
+mapbiomas,319113,Cerrado,2019,natural,1,3,984
+mapbiomas,319119,Cerrado,2019,natural,1,9,806404
+mapbiomas,320110,Cerrado,2020,natural,1,0,40612
+mapbiomas,320111,Cerrado,2020,natural,1,1,1770
+mapbiomas,320112,Cerrado,2020,natural,1,2,2724
+mapbiomas,320113,Cerrado,2020,natural,1,3,2791
+mapbiomas,320119,Cerrado,2020,natural,1,9,956209
+mapbiomas,321110,Cerrado,2021,natural,1,0,4905
+mapbiomas,321111,Cerrado,2021,natural,1,1,6676
+mapbiomas,321112,Cerrado,2021,natural,1,2,2168
+mapbiomas,321119,Cerrado,2021,natural,1,9,796879
+mapbiomas,322110,Cerrado,2022,natural,1,0,9092
+mapbiomas,322111,Cerrado,2022,natural,1,1,7348
+mapbiomas,322119,Cerrado,2022,natural,1,9,922424
+mapbiomas,323110,Cerrado,2023,natural,1,0,9925
+mapbiomas,323119,Cerrado,2023,natural,1,9,1019336
+mapbiomas,410110,Mata Atlântica,2010,natural,1,0,18559
+mapbiomas,410111,Mata Atlântica,2010,natural,1,1,0
+mapbiomas,410112,Mata Atlântica,2010,natural,1,2,1756
+mapbiomas,410113,Mata Atlântica,2010,natural,1,3,1971
+mapbiomas,410119,Mata Atlântica,2010,natural,1,9,162792
+mapbiomas,411110,Mata Atlântica,2011,natural,1,0,14057
+mapbiomas,411111,Mata Atlântica,2011,natural,1,1,0
+mapbiomas,411112,Mata Atlântica,2011,natural,1,2,3786
+mapbiomas,411113,Mata Atlântica,2011,natural,1,3,2228
+mapbiomas,411119,Mata Atlântica,2011,natural,1,9,147430
+mapbiomas,412110,Mata Atlântica,2012,natural,1,0,16004
+mapbiomas,412111,Mata Atlântica,2012,natural,1,1,0
+mapbiomas,412112,Mata Atlântica,2012,natural,1,2,4545
+mapbiomas,412113,Mata Atlântica,2012,natural,1,3,3667
+mapbiomas,412119,Mata Atlântica,2012,natural,1,9,144387
+mapbiomas,413110,Mata Atlântica,2013,natural,1,0,21849
+mapbiomas,413111,Mata Atlântica,2013,natural,1,1,0
+mapbiomas,413112,Mata Atlântica,2013,natural,1,2,7732
+mapbiomas,413113,Mata Atlântica,2013,natural,1,3,1238
+mapbiomas,413119,Mata Atlântica,2013,natural,1,9,159594
+mapbiomas,414110,Mata Atlântica,2014,natural,1,0,21402
+mapbiomas,414111,Mata Atlântica,2014,natural,1,1,0
+mapbiomas,414112,Mata Atlântica,2014,natural,1,2,3091
+mapbiomas,414113,Mata Atlântica,2014,natural,1,3,1178
+mapbiomas,414119,Mata Atlântica,2014,natural,1,9,125843
+mapbiomas,415110,Mata Atlântica,2015,natural,1,0,30618
+mapbiomas,415111,Mata Atlântica,2015,natural,1,1,0
+mapbiomas,415112,Mata Atlântica,2015,natural,1,2,2772
+mapbiomas,415113,Mata Atlântica,2015,natural,1,3,1754
+mapbiomas,415119,Mata Atlântica,2015,natural,1,9,120592
+mapbiomas,416110,Mata Atlântica,2016,natural,1,0,13302
+mapbiomas,416111,Mata Atlântica,2016,natural,1,1,0
+mapbiomas,416112,Mata Atlântica,2016,natural,1,2,2897
+mapbiomas,416113,Mata Atlântica,2016,natural,1,3,2309
+mapbiomas,416119,Mata Atlântica,2016,natural,1,9,108825
+mapbiomas,417110,Mata Atlântica,2017,natural,1,0,11236
+mapbiomas,417111,Mata Atlântica,2017,natural,1,1,1
+mapbiomas,417112,Mata Atlântica,2017,natural,1,2,3666
+mapbiomas,417113,Mata Atlântica,2017,natural,1,3,338
+mapbiomas,417119,Mata Atlântica,2017,natural,1,9,103039
+mapbiomas,418110,Mata Atlântica,2018,natural,1,0,14539
+mapbiomas,418111,Mata Atlântica,2018,natural,1,1,1
+mapbiomas,418112,Mata Atlântica,2018,natural,1,2,631
+mapbiomas,418113,Mata Atlântica,2018,natural,1,3,92
+mapbiomas,418119,Mata Atlântica,2018,natural,1,9,110350
+mapbiomas,419110,Mata Atlântica,2019,natural,1,0,16432
+mapbiomas,419111,Mata Atlântica,2019,natural,1,1,11
+mapbiomas,419112,Mata Atlântica,2019,natural,1,2,142
+mapbiomas,419113,Mata Atlântica,2019,natural,1,3,136
+mapbiomas,419119,Mata Atlântica,2019,natural,1,9,143911
+mapbiomas,420110,Mata Atlântica,2020,natural,1,0,2945
+mapbiomas,420111,Mata Atlântica,2020,natural,1,1,7
+mapbiomas,420112,Mata Atlântica,2020,natural,1,2,183
+mapbiomas,420113,Mata Atlântica,2020,natural,1,3,82
+mapbiomas,420119,Mata Atlântica,2020,natural,1,9,123571
+mapbiomas,421110,Mata Atlântica,2021,natural,1,0,1886
+mapbiomas,421111,Mata Atlântica,2021,natural,1,1,8
+mapbiomas,421112,Mata Atlântica,2021,natural,1,2,48
+mapbiomas,421119,Mata Atlântica,2021,natural,1,9,154959
+mapbiomas,422110,Mata Atlântica,2022,natural,1,0,2414
+mapbiomas,422111,Mata Atlântica,2022,natural,1,1,1
+mapbiomas,422119,Mata Atlântica,2022,natural,1,9,129784
+mapbiomas,423110,Mata Atlântica,2023,natural,1,0,759
+mapbiomas,423119,Mata Atlântica,2023,natural,1,9,115627
+mapbiomas,510110,Pampa,2010,natural,1,0,29376
+mapbiomas,510112,Pampa,2010,natural,1,2,10547
+mapbiomas,510113,Pampa,2010,natural,1,3,8180
+mapbiomas,510119,Pampa,2010,natural,1,9,79299
+mapbiomas,511110,Pampa,2011,natural,1,0,34125
+mapbiomas,511112,Pampa,2011,natural,1,2,21031
+mapbiomas,511113,Pampa,2011,natural,1,3,11046
+mapbiomas,511119,Pampa,2011,natural,1,9,59960
+mapbiomas,512110,Pampa,2012,natural,1,0,33316
+mapbiomas,512111,Pampa,2012,natural,1,1,0
+mapbiomas,512112,Pampa,2012,natural,1,2,19876
+mapbiomas,512113,Pampa,2012,natural,1,3,12264
+mapbiomas,512119,Pampa,2012,natural,1,9,58170
+mapbiomas,513110,Pampa,2013,natural,1,0,46402
+mapbiomas,513112,Pampa,2013,natural,1,2,27678
+mapbiomas,513113,Pampa,2013,natural,1,3,5142
+mapbiomas,513119,Pampa,2013,natural,1,9,62680
+mapbiomas,514110,Pampa,2014,natural,1,0,44444
+mapbiomas,514112,Pampa,2014,natural,1,2,17071
+mapbiomas,514113,Pampa,2014,natural,1,3,6806
+mapbiomas,514119,Pampa,2014,natural,1,9,34129
+mapbiomas,515110,Pampa,2015,natural,1,0,49327
+mapbiomas,515112,Pampa,2015,natural,1,2,20510
+mapbiomas,515113,Pampa,2015,natural,1,3,6477
+mapbiomas,515119,Pampa,2015,natural,1,9,33834
+mapbiomas,516110,Pampa,2016,natural,1,0,29816
+mapbiomas,516112,Pampa,2016,natural,1,2,12366
+mapbiomas,516113,Pampa,2016,natural,1,3,6546
+mapbiomas,516119,Pampa,2016,natural,1,9,31226
+mapbiomas,517110,Pampa,2017,natural,1,0,32174
+mapbiomas,517111,Pampa,2017,natural,1,1,0
+mapbiomas,517112,Pampa,2017,natural,1,2,17536
+mapbiomas,517113,Pampa,2017,natural,1,3,1656
+mapbiomas,517119,Pampa,2017,natural,1,9,44502
+mapbiomas,518110,Pampa,2018,natural,1,0,30338
+mapbiomas,518112,Pampa,2018,natural,1,2,5262
+mapbiomas,518113,Pampa,2018,natural,1,3,471
+mapbiomas,518119,Pampa,2018,natural,1,9,62669
+mapbiomas,519110,Pampa,2019,natural,1,0,30312
+mapbiomas,519111,Pampa,2019,natural,1,1,1
+mapbiomas,519112,Pampa,2019,natural,1,2,311
+mapbiomas,519113,Pampa,2019,natural,1,3,187
+mapbiomas,519119,Pampa,2019,natural,1,9,96092
+mapbiomas,520110,Pampa,2020,natural,1,0,10247
+mapbiomas,520112,Pampa,2020,natural,1,2,143
+mapbiomas,520113,Pampa,2020,natural,1,3,661
+mapbiomas,520119,Pampa,2020,natural,1,9,95888
+mapbiomas,521110,Pampa,2021,natural,1,0,1850
+mapbiomas,521111,Pampa,2021,natural,1,1,0
+mapbiomas,521112,Pampa,2021,natural,1,2,1485
+mapbiomas,521119,Pampa,2021,natural,1,9,140747
+mapbiomas,522110,Pampa,2022,natural,1,0,1048
+mapbiomas,522111,Pampa,2022,natural,1,1,7
+mapbiomas,522119,Pampa,2022,natural,1,9,66653
+mapbiomas,523110,Pampa,2023,natural,1,0,1317
+mapbiomas,523119,Pampa,2023,natural,1,9,57078
+mapbiomas,610110,Pantanal,2010,natural,1,0,6
+mapbiomas,610112,Pantanal,2010,natural,1,2,54
+mapbiomas,610113,Pantanal,2010,natural,1,3,33
+mapbiomas,610119,Pantanal,2010,natural,1,9,33146
+mapbiomas,611110,Pantanal,2011,natural,1,0,35
+mapbiomas,611112,Pantanal,2011,natural,1,2,46
+mapbiomas,611113,Pantanal,2011,natural,1,3,1
+mapbiomas,611119,Pantanal,2011,natural,1,9,37761
+mapbiomas,612110,Pantanal,2012,natural,1,0,24
+mapbiomas,612112,Pantanal,2012,natural,1,2,18
+mapbiomas,612113,Pantanal,2012,natural,1,3,26
+mapbiomas,612119,Pantanal,2012,natural,1,9,35944
+mapbiomas,613110,Pantanal,2013,natural,1,0,39
+mapbiomas,613112,Pantanal,2013,natural,1,2,119
+mapbiomas,613113,Pantanal,2013,natural,1,3,5
+mapbiomas,613119,Pantanal,2013,natural,1,9,33588
+mapbiomas,614110,Pantanal,2014,natural,1,0,19
+mapbiomas,614112,Pantanal,2014,natural,1,2,2
+mapbiomas,614119,Pantanal,2014,natural,1,9,30757
+mapbiomas,615110,Pantanal,2015,natural,1,0,142
+mapbiomas,615112,Pantanal,2015,natural,1,2,0
+mapbiomas,615113,Pantanal,2015,natural,1,3,0
+mapbiomas,615119,Pantanal,2015,natural,1,9,24910
+mapbiomas,616110,Pantanal,2016,natural,1,0,66
+mapbiomas,616112,Pantanal,2016,natural,1,2,0
+mapbiomas,616119,Pantanal,2016,natural,1,9,37187
+mapbiomas,617110,Pantanal,2017,natural,1,0,30
+mapbiomas,617112,Pantanal,2017,natural,1,2,0
+mapbiomas,617119,Pantanal,2017,natural,1,9,30974
+mapbiomas,618110,Pantanal,2018,natural,1,0,14
+mapbiomas,618112,Pantanal,2018,natural,1,2,0
+mapbiomas,618113,Pantanal,2018,natural,1,3,1
+mapbiomas,618119,Pantanal,2018,natural,1,9,39119
+mapbiomas,619110,Pantanal,2019,natural,1,0,6
+mapbiomas,619119,Pantanal,2019,natural,1,9,39064
+mapbiomas,620110,Pantanal,2020,natural,1,0,3
+mapbiomas,620119,Pantanal,2020,natural,1,9,56943
+mapbiomas,621110,Pantanal,2021,natural,1,0,22
+mapbiomas,621119,Pantanal,2021,natural,1,9,74445
+mapbiomas,622110,Pantanal,2022,natural,1,0,43
+mapbiomas,622119,Pantanal,2022,natural,1,9,61367
+mapbiomas,623110,Pantanal,2023,natural,1,0,0
+mapbiomas,623119,Pantanal,2023,natural,1,9,108589

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brazil-deforestation"
+version = "1.0.0"
+description = "Forest loss and cropland in Brazil's biomes: Global Forest Watch and MapBiomas compared"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["earthengine-api>=1.5", "matplotlib>=3.8", "numpy>=1.26", "pandas>=2.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["brazil_deforestation"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

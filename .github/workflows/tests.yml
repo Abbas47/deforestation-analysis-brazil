@@ -1,0 +1,24 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12']
+    env:
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install '.[dev]'
+      - run: python -m pytest -q
+      - name: Rebuild the tables and check that they match the published ones
+        run: |
+          python -m brazil_deforestation.tables
+          git diff --exit-code -- results/summary.csv results/yearly.csv results/check_mapbiomas.csv
+      - run: python -m brazil_deforestation.figures
